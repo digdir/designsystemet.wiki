@@ -1,7 +1,5 @@
 - Liste over eksisterende designsystem i det offentlige. 
-
 - SSB: https://design.ssb.no/
-
 - SIKT: https://designsystem.sikt.no/
 
 Lånekassen: https://calm-hill-068549003.azurestaticapps.net/?path=/docs/introduction-welcome--docs
