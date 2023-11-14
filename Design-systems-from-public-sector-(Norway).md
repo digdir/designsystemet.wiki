@@ -1,5 +1,6 @@
 - Arbeidstilsynet: https://design.arbeidstilsynet.no/?path=/docs/dokumentasjon-velkommen--page
 - DFØ: https://komponenter.dfo.no/ / [profilveileder](https://dfo.no/om-dfo/dfos-profilveileder/skal-du-utvikle-digitale-losninger-dfo)
+- Deichman: https://digibib.github.io/deichman-ui/?path=/story/base--about
 - DHIS2/UiO: https://ui.dhis2.nu/demo/?path=/story/table--static-layout 
 - Domstolene: https://design.domstol.no/987b33f71/p/74a507-domstolenes-designsystem
 - Entur: https://design.entur.no/
