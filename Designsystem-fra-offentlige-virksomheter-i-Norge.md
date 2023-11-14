@@ -20,6 +20,6 @@
 - DHIS2/UiO: https://ui.dhis2.nu/demo/?path=/story/table--static-layout 
 - NTNU? https://design.online.ntnu.no/?path=/docs/forms-toggle-switch--default-story 
 - Politiet: https://www.politiet.no/design/
-- Fiskeridirektoratet har, men finner ikke lenken.
-- Forsvaret har, men finner ikke lenken.
-- Statens vegvesen har, men finner ikke lenken.
+- Fiskeridirektoratet (could not find link)
+- Forsvaret (could not find link)
+- Statens vegvesen (could not find link)
