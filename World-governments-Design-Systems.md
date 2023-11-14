@@ -1,9 +1,14 @@
+A list of design systems that gov departments are developing
+
 - Argentina - https://argob.github.io/poncho/
 
 - Australia - https://gold.designsystemau.org/
 
+- Brazil: https://www.gov.br/ds/home
+
 - Canada - https://design.gccollab.ca/ (old?)
-  - https://articles.alpha.canada.ca/forms-formulaires/ (new?)
+  - Canada.ca Design System: https://www.canada.ca/en/government/about/design-system.html
+  - GC Design System: https://design.alpha.canada.ca/en/
 
 - Czech Republic - https://designsystem.gov.cz/#/
 
@@ -29,10 +34,18 @@
 
 - Singapore - https://www.designsystem.tech.gov.sg/
 
-- Switserland - https://swiss.github.io/styleguide/en/
+- Scotland - https://designsystem.gov.scot/
+
+- Switzerland - https://swiss.github.io/styleguide/en/
 
 - United States - https://designsystem.digital.gov/
 
 - UK - https://design-system.service.gov.uk/
 
 - Ukraine - https://diia-en.fedoriv.com/
+
+
+---
+
+Resources:
+- https://codinhood.com/post/world-government-design-systems/
