@@ -1,4 +1,4 @@
-A list of design systems that gov departments are developing
+
 
 - Argentina - https://argob.github.io/poncho/
 
