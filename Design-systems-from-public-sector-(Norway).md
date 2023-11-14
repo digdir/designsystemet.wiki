@@ -1,4 +1,8 @@
 
+- Nav: https://aksel.nav.no/
+- Oslo Kommune: https://punkt.oslo.kommune.no/latest/
+- Oslo Origo: https://designsystem.oslo.kommune.no/#/
+- Skatteetaten: https://www.skatteetaten.no/stilogtone/designsystemet/
 - SSB: https://design.ssb.no/
 - SIKT: https://designsystem.sikt.no/
 - Lånekassen: https://calm-hill-068549003.azurestaticapps.net/?path=/docs/introduction-welcome--docs
