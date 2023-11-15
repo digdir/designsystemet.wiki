@@ -13,6 +13,7 @@
 - Kartverket: https://kartverket.github.io/kvib/storybook
 - Lillestrøm kommune: https://design.lillestrom.kommune.no/guide/
 - Lånekassen: https://calm-hill-068549003.azurestaticapps.net/?path=/docs/introduction-welcome--docs
+- Mattilsynet: https://mattilsynet.github.io/designsystem/?path=/docs/visual-style-colors--docs
 - Miljødirektoratet: https://design.miljodirektoratet.no/
 - Nav: https://aksel.nav.no/
 - Nasjonal Digital Læringsarena: https://designmanual.ndla.no/?path=/story/velkommen--velkommen 
