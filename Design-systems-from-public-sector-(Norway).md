@@ -32,3 +32,7 @@
 - Utdanning no: https://design.utdanning.no/
 - Vestfold og telemark fylkeskommune: https://komponenter.vtfk.no/?path=/docs/dokumentasjon--designsystem
 - Vy: https://spor.vy.no/
+
+
+Delvis eid av staten: 
+- Equinor: https://eds.equinor.com/0b0c666ab/p/238bf3-equinor-design-system
