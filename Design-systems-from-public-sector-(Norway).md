@@ -28,3 +28,4 @@
 - Statsforvalteren: https://bak.statsforvalteren.no/storybook/index.html?path=/story/introduction--page
 - Utdanning no: https://design.utdanning.no/
 - Vestfold og telemark fylkeskommune: https://komponenter.vtfk.no/?path=/docs/dokumentasjon--designsystem
+- Vy: https://spor.vy.no/
