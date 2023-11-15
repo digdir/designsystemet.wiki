@@ -16,6 +16,7 @@
 - Miljødirektoratet: https://design.miljodirektoratet.no/
 - Nav: https://aksel.nav.no/
 - Nasjonal Digital Læringsarena: https://designmanual.ndla.no/?path=/story/velkommen--velkommen 
+- NRK: https://static.nrk.no/origo/latest/index.html
 - NTNU https://design.online.ntnu.no/?path=/docs/forms-toggle-switch--default-story 
 - Oslo Kommune: https://punkt.oslo.kommune.no/latest/
 - Oslo Origo: https://designsystem.oslo.kommune.no/#/
