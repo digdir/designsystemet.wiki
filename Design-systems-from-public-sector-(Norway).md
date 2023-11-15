@@ -21,6 +21,7 @@
 - Oslo Origo: https://designsystem.oslo.kommune.no/#/
 - Politiet: https://www.politiet.no/design/
 - Posten og Bring: https://hedwig.posten.no/
+- Ruter: https://brand.ruter.no/
 - SIKT: https://designsystem.sikt.no/
 - Skatteetaten: https://www.skatteetaten.no/stilogtone/designsystemet/
 - SSB: https://design.ssb.no/
