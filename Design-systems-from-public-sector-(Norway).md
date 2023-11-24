@@ -16,7 +16,7 @@
 - Mattilsynet: https://mattilsynet.github.io/designsystem/?path=/docs/visual-style-colors--docs
 - Miljødirektoratet: https://design.miljodirektoratet.no/
 - Nav: https://aksel.nav.no/
-- Nasjonal Digital Læringsarena: https://designmanual.ndla.no/?path=/story/velkommen--velkommen 
+- Nasjonal Digital Læringsarena (NDLA): https://designmanual.ndla.no/?path=/story/welcome--welcome
 - NRK: https://static.nrk.no/origo/latest/index.html
 - NTNU https://design.online.ntnu.no/?path=/docs/forms-toggle-switch--default-story 
 - Oslo Kommune: https://designsystem.oslo.kommune.no/#/
