@@ -8,7 +8,7 @@
 - Czech Republic - https://designsystem.gov.cz/#/
 - Denmark - https://designsystem.dk/
 - Estonia - https://brand.estonia.ee/?lang=en
-- Flanders - [https://www.vlaanderen.be/digitaal-vlaanderen/onze-oplossing...](https://www.vlaanderen.be/digitaal-vlaanderen/onze-oplossingen/webplatform)
+- Flanders (Belgia) - [https://www.vlaanderen.be/digitaal-vlaanderen/onze-oplossing...](https://www.vlaanderen.be/digitaal-vlaanderen/onze-oplossingen/webplatform)
 - France - https://www.systeme-de-design.gouv.fr/
 - Germany - https://styleguide.bundesregierung.de/sg-de/
 - Greece - https://guide.services.gov.gr/
