@@ -2,12 +2,11 @@
 - Argentina - https://argob.github.io/poncho/
 - Australia - https://gold.designsystemau.org/
 - Brazil: https://www.gov.br/ds/home
-- Canada - https://design.gccollab.ca/ (old?)
-  - Canada.ca Design System: https://www.canada.ca/en/government/about/design-system.html
-  - GC Design System: https://design.alpha.canada.ca/en/
+- Canada - https://design.alpha.canada.ca/en/
 - Czech Republic - https://designsystem.gov.cz/#/
 - Denmark - https://designsystem.dk/
 - Estonia - https://brand.estonia.ee/?lang=en
+- Finland - https://hds.hel.fi/
 - Flanders (Belgia) - [https://www.vlaanderen.be/digitaal-vlaanderen/onze-oplossing...](https://www.vlaanderen.be/digitaal-vlaanderen/onze-oplossingen/webplatform)
 - France - https://www.systeme-de-design.gouv.fr/
 - Germany - https://styleguide.bundesregierung.de/sg-de/
