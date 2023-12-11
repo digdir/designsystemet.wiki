@@ -19,6 +19,7 @@
 - New Zealand - [https://www.digital.govt.nz/standards-and-guidance/design-an...](https://www.digital.govt.nz/standards-and-guidance/design-and-ux/new-zealand-government-design-system/)
 - Singapore - https://www.designsystem.tech.gov.sg/
 - Scotland - https://designsystem.gov.scot/
+- Sverige - https://designsystem.arbetsformedlingen.se/
 - Switzerland - https://swiss.github.io/styleguide/en/
 - United States - https://designsystem.digital.gov/
 - UK - https://design-system.service.gov.uk/
