@@ -14,6 +14,8 @@
 - Greece - https://guide.services.gov.gr/
 - Italy - https://developers.italia.it/en/designers/
 - Island: https://ui.devland.is/
+- Kypros: https://gov-cy.github.io/govcy-design-system-docs/
+- Madagaskar: https://www.figma.com/community/file/1058694293070236564/ugd-design-system
 - Netherlands - [https://www.digitaleoverheid.nl/achtergrondartikelen/het-nl-...](https://www.digitaleoverheid.nl/achtergrondartikelen/het-nl-design-system-van-en-voor-de-hele-overheid/)
 - New Zealand - [https://www.digital.govt.nz/standards-and-guidance/design-an...](https://www.digital.govt.nz/standards-and-guidance/design-and-ux/new-zealand-government-design-system/)
 - Singapore - https://www.designsystem.tech.gov.sg/
