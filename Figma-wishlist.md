@@ -1,3 +1,4 @@
 1. [Need a way to “get latest updates” or “subscribe to changes” from a published community file](https://forum.figma.com/t/need-a-way-to-get-latest-updates-or-subscribe-to-changes-from-a-published-community-file/32571)
 2. [Variants: Set default variant based on order of property values](https://forum.figma.com/t/variants-set-default-variant-based-on-order-of-property-values/1369)
 3. [Expose nested instances -> at property level](https://forum.figma.com/t/expose-nested-instances-at-property-level/30052)
+4. [Clear variables that dont exist](https://forum.figma.com/t/how-to-clear-used-variables-that-don-t-exist-in-the-file-anymore/51694/43?page=2)
