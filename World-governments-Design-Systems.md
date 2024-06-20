@@ -1,6 +1,7 @@
 
 - Argentina - https://argob.github.io/poncho/
 - Australia - https://gold.designsystemau.org/
+- Belgia - [https://www.vlaanderen.be/digitaal-vlaanderen/onze-oplossing...](https://www.vlaanderen.be/digitaal-vlaanderen/onze-oplossingen/webplatform)
 - Brazil: https://www.gov.br/ds/home
 - Canada - https://design.alpha.canada.ca/en/
 - Czech Republic - https://designsystem.gov.cz/#/
@@ -8,7 +9,6 @@
 - Estonia - https://brand.estonia.ee/?lang=en
 - Finland Helsinki - https://hds.hel.fi/
 - Finland Suomi - https://designsystem.suomi.fi/
-- Flanders (Belgia) - [https://www.vlaanderen.be/digitaal-vlaanderen/onze-oplossing...](https://www.vlaanderen.be/digitaal-vlaanderen/onze-oplossingen/webplatform)
 - France - https://www.systeme-de-design.gouv.fr/
 - Germany - https://styleguide.bundesregierung.de/sg-de/
 - Greece - https://guide.services.gov.gr/
