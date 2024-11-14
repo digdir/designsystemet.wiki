@@ -74,3 +74,12 @@ I sammenheng med at vi kommer til å tilby mye skjemakomponenter burde vi nok vu
 
 **3.3.3 Forslag ved feil (Nivå AA)**
 Naturlig del av mønster for feilmeldinger i skjema eller henvisning til UUTilsynets informasjon om dette.
+
+
+
+
+-----
+
+
+Relevant:
+- https://noti.st/khawk27/8oOH4J/using-design-tokens-to-up-your-accessibility-game#sEDArrF
