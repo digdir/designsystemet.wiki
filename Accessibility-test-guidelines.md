@@ -73,6 +73,54 @@ _Disse testene kan skrives mer konkrete til hver komponent_
 ## Alert
 _Description_
 
+**Zoom**
+Sett inn zoom regler når ferdig
+
+**Keyboard og navigasjon**
+Ingen interaktive elementer, utgår...
+
+**Skjermleser**
+- Om alert dukker opp dynamisk skal det bli lest opp av skjermleser. Les mer på [mønster for systemvarsler](https://www.designsystemet.no/monstre/systemvarsler#kode)
+- Bruk en fornuftig aria rolle. Les mer i [UUTilsynet artikkel om statusbeskjeder](https://www.uutilsynet.no/wcag-standarden/413-statusbeskjeder-niva-aa/152)
+
+**Kontrast**
+- Tekst har 4.5:1 kontrast mot bakgrunnsfargen
+- Ikon har 3:1 kontrast mot bakgrunnsfargen
+
+**Implementasjonstester**
+- Om du har en overskrift i `alert` må du passe på at det legges fornuftig i overskriftsrekkefølgen
+
+## Badge
+**Zoom**
+Sett inn zoom regler når ferdig
+
+**Keyboard og navigasjon**
+Ingen interaktive elementer, utgår...
+
+**Skjermleser**
+- Badge har en `aria-label` som beskriver hva den kommuniserer (Implementasjonstest?)
+
+**Kontrast**
+- Tekst har 4.5:1 kontrast til bakgrunnen
+
+## Breadcrumbs
+**Zoom**
+- Test mobilvisning av breadcrumbs
+- Legg inn resten av zoom regler
+
+**Keyboard og navigasjon**
+Legg inn testrutiner her
+
+**Skjermleser**
+- Breadcrumbs har rollen `nav`
+  - Når breadcrumbs blir en tilbakelink i mobilversjonen, skal den ikke ha rollen `nav`. Linken må annonsere at du går tilbake et steg. 
+- Hvilken side som er aktiv blir annonsert av skjermleser
+
+**Kontrast**
+Blir håndtert av link komponenten? 
+
+
+
 
 ## Details
 _Description_
