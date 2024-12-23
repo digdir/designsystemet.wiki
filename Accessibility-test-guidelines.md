@@ -1,6 +1,8 @@
 This is a page dedicated to test we do to ensure that our components follow the WCAG guidelines
 
-## Gjentagende tester: 
+## Gjentagende tester
+Disse testene vil gjenta seg i mange av komponentene våre. Jeg ønsker at vi tar en review av disse før de kopieres inn der de skal i rutinene. 
+
 ### Zoom (gjentagende)
 **Når jeg forstørrer grensesnittet til 400%**
 - er det ikke noe innhold som forsvinner, overlapper eller på andre måter blir vanskelig å forstå
@@ -43,8 +45,17 @@ _NB: Komponenter med spesielle mønster for tastatur navigasjon må ha disse def
 
 [2.1.2 Ingen tastaturfelle (A)](https://www.uutilsynet.no/wcag-standarden/212-ingen-tastaturfelle-niva/99)
 
+---
+
+### Skjermleser (gjentagende)
+Disse testene finner ikke ut av om komponent har en god brukeropplevelse. Kun at komponenten oppfører seg som forventet ut i fra hvilken type element og hvilke aria elementer vi bruker.
+
+- Er komponenten basert på et native HTML element. Test at den oppfører seg som forventet. 
+- Bruker vi aria-roller? Test at de fungerer som forventet
+- Bruker vi andre aria elementer? Test at disse fungerer som forventet
 
 ---
+
 ## Details
 _Description_
 
@@ -62,6 +73,7 @@ Sett inn keyboardregler
 ### Skjermleser
 - Forteller om komponenten er utvidet eller minimert. (Ord brukt av Voice Over)
 - Innhold blir lest opp i en logisk rekkefølge 
+
 NB: Skal vi ha noe om state blir lest på toggling? I VoiceOver skjer ikke det i dag. (Testet på native details også og får samme opplevelse)
 
 ### Implementasjonstester
