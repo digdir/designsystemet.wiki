@@ -1,8 +1,8 @@
 This is a page dedicated to test we do to ensure that our components follow the WCAG guidelines
 
-Gjentagende tester: 
-### Zoom
-#### Når jeg forstørrer grensesnittet til 400%
+## Gjentagende tester: 
+### Zoom (gjentagende)
+**Når jeg forstørrer grensesnittet til 400%**
 - er det ikke noe innhold som forsvinner, overlapper eller på andre måter blir vanskelig å forstå
 - må jeg ikke scrolle i to retninger for å se alt innholdet
 
@@ -14,14 +14,14 @@ Gjentagende tester:
 
 [1.4.4 Endring av tekststørrelse (AA)](https://www.uutilsynet.no/wcag-standarden/144-endring-av-tekststorrelse-niva-aa/96)
 
-NB: Her må vi bestemme om vi skal si at man ikke bare skal teste med browser zoom, men også kun tekstforstørring
+_NB: Her må vi bestemme om vi skal si at man ikke bare skal teste med browser zoom, men også kun tekstforstørring_
 
 **Når jeg endrer tekstverdier**
 - er det ikke noe innhold som forsvinner, overlapper eller på andre måter blir vanskelig å forstå 
 
 **Tips:** Bookmarklets er den enkleste måten å teste dette kravet på. Disse endrer typografiverdiene til terskelverdiene for deg. Et eksempel her: [Bookmarklet for text spacing](https://codepen.io/2kool2/pen/LYzVeLO9)
 
-NB: Er det greit å tipse om slike verktøy?
+_NB: Er det greit å tipse om slike verktøy?_
 
 [1.4.12 Tekstavstand (AA)](https://www.uutilsynet.no/wcag-standarden/1412-tekstavstand-niva-aa/146)
 
@@ -33,12 +33,15 @@ Når jeg bruker tastatur
 - og komponenten har flere interaktive elementer, når jeg alle med tastatur
 - blir jeg ikke sittende fast 
 
-NB: Komponenter med spesielle mønster for tastatur navigasjon må ha disse definert i sine tester
+_NB: Komponenter med spesielle mønster for tastatur navigasjon må ha disse definert i sine tester_
 
-[1.4.11 kontrast for ikke tekstlig innhold (aa)](https://www.uutilsynet.no/wcag-standarden/1411-kontrast-ikke-tekstlig-innhold-niva-aa/145)
+[1.4.11 kontrast for ikke tekstlig innhold (AA)](https://www.uutilsynet.no/wcag-standarden/1411-kontrast-ikke-tekstlig-innhold-niva-aa/145)
 
 [2.4.7 Synlig fokus (AA)](https://www.uutilsynet.no/wcag-standarden/247-synlig-fokus-niva-aa/109)
+
 [2.1.1 Tastatur (A)](https://www.uutilsynet.no/wcag-standarden/211-tastatur-niva/98)
+
+[2.1.2 Ingen tastaturfelle (A)](https://www.uutilsynet.no/wcag-standarden/212-ingen-tastaturfelle-niva/99)
 
 
 ---
