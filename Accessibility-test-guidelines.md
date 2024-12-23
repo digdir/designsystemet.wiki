@@ -50,4 +50,19 @@ _Description_
 
 ### Zoom
 Sett inn zoom regler når ferdig
-###
+
+### Keyboard og navigasjon
+Sett inn keyboardregler
+
+**Accordion åpnes når jeg trykker**
+- `enter`
+- `space`
+- VO-click
+- med musepeker
+
+### Implementasjonstester
+- Riktig rekkefølge på overskrifter 
+
+## Potensielt ofte stilte spørsmål
+**Implemenstasjonstester** Tester som burde gjøres når komponenten er i bruk i en tjeneste. Kan ikke gjøres av designsystemet
+**VO-click** Definer det her
