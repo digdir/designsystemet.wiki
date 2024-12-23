@@ -45,7 +45,7 @@ _NB: Komponenter med spesielle mønster for tastatur navigasjon må ha disse def
 
 
 ---
-## Accordion
+## Details
 _Description_
 
 ### Zoom
@@ -54,15 +54,21 @@ Sett inn zoom regler når ferdig
 ### Keyboard og navigasjon
 Sett inn keyboardregler
 
-**Accordion åpnes når jeg trykker**
+**Details åpnes når jeg trykker**
 - `enter`
 - `space`
-- VO-click
 - med musepeker
 
-### Implementasjonstester
-- Riktig rekkefølge på overskrifter 
+### Skjermleser
+- Forteller om komponenten er utvidet eller minimert. (Ord brukt av Voice Over)
+- Innhold blir lest opp i en logisk rekkefølge 
+NB: Skal vi ha noe om state blir lest på toggling? I VoiceOver skjer ikke det i dag. (Testet på native details også og får samme opplevelse)
 
-## Potensielt ofte stilte spørsmål
+### Implementasjonstester
+- Details får riktige overskriftsnivå i forhold til resten av siden
+
+## Potensielt ofte stilte spørsmål 😅
+_Her legger vi ting som må forklares bedre eller omformuleres_
 **Implemenstasjonstester** Tester som burde gjøres når komponenten er i bruk i en tjeneste. Kan ikke gjøres av designsystemet
+
 **VO-click** Definer det her
