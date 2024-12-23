@@ -5,11 +5,10 @@ Disse testene vil gjenta seg i mange av komponentene våre. Jeg ønsker at vi ta
 
 ### Zoom (gjentagende)
 **Når jeg forstørrer grensesnittet til 400%**
-- er det ikke noe innhold som forsvinner, overlapper eller på andre måter blir vanskelig å forstå
-- må jeg ikke scrolle i to retninger for å se alt innholdet
+- er det ikke noe innhold som forsvinner, overlapper eller på andre måter blir vanskelig å forstå`
+- må jeg ikke scrolle i to retninger for å se alt innholdet`
 
 [1.4.10 Dynamisk tilpasning (AA)](https://www.uutilsynet.no/wcag-standarden/1410-dynamisk-tilpasning-reflow-niva-aa/144)
-
 
 **Når jeg forstørrer tekst til 200%**
 - er det ikke noe innhold som forsvinner, overlapper eller på andre måter blir vanskelig å forstå 
@@ -28,6 +27,7 @@ _NB: Er det greit å tipse om slike verktøy?_
 [1.4.12 Tekstavstand (AA)](https://www.uutilsynet.no/wcag-standarden/1412-tekstavstand-niva-aa/146)
 
 ---
+
 ### Keyboard (gjentagende)
 Når jeg bruker tastatur
 - får komponenten en synlig fokusindikator
@@ -56,6 +56,24 @@ Disse testene finner ikke ut av om komponent har en god brukeropplevelse. Kun at
 
 ---
 
+### Kontrast (gjentagende)
+Komponenten inneholder tekst
+- Tekst har minst 4.5:1 kontrast til bakgrunnsfargen
+  - Stor tekst har minst 3:1 kontrast til bakgrunnsfargen (tekst satt i en størrelse på 18 punkter eller 14 punkter (fet skrift))
+
+Komponenten har visuelle elementer som må sees for å forstå hva den er og hvilken tilstand den er i
+- De visuelle elementene har 3:1 kontrast til bakgrunnsfargen
+
+_Disse testene kan skrives mer konkrete til hver komponent_
+
+[1.4.3 Kontrast (minimum) (AA)](https://www.uutilsynet.no/wcag-standarden/143-kontrast-minimum-niva-aa/95) 
+
+[1.4.11 Kontrast for ikke-tekstling innhold](https://www.uutilsynet.no/veiledning/1411-kontrast-ikke-tekstlig-innhold/1241)
+
+## Alert
+_Description_
+
+
 ## Details
 _Description_
 
@@ -70,17 +88,24 @@ Sett inn keyboardregler
 - `space`
 - med musepeker
 
-### Skjermleser
+**Skjermleser**
 - Forteller om komponenten er utvidet eller minimert. (Ord brukt av Voice Over)
 - Innhold blir lest opp i en logisk rekkefølge 
 
 NB: Skal vi ha noe om state blir lest på toggling? I VoiceOver skjer ikke det i dag. (Testet på native details også og får samme opplevelse)
 
-### Implementasjonstester
+**Kontrast**
+- All tekst har 4.5:1 kontrast til bakgrunnsfarge
+- Chevron ikon har 3:1 kontrast til bakgrunnsfarge
+
+**Implementasjonstester**
 - Details får riktige overskriftsnivå i forhold til resten av siden
+
+
 
 ## Potensielt ofte stilte spørsmål 😅
 _Her legger vi ting som må forklares bedre eller omformuleres_
+
 **Implemenstasjonstester** Tester som burde gjøres når komponenten er i bruk i en tjeneste. Kan ikke gjøres av designsystemet
 
 **VO-click** Definer det her
