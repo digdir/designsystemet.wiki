@@ -1,1 +1,50 @@
 This is a page dedicated to test we do to ensure that our components follow the WCAG guidelines
+
+Gjentagende tester: 
+### Zoom
+#### Når jeg forstørrer grensesnittet til 400%
+- er det ikke noe innhold som forsvinner, overlapper eller på andre måter blir vanskelig å forstå
+- må jeg ikke scrolle i to retninger for å se alt innholdet
+
+[1.4.10 Dynamisk tilpasning (AA)](https://www.uutilsynet.no/wcag-standarden/1410-dynamisk-tilpasning-reflow-niva-aa/144)
+
+
+**Når jeg forstørrer tekst til 200%**
+- er det ikke noe innhold som forsvinner, overlapper eller på andre måter blir vanskelig å forstå 
+
+[1.4.4 Endring av tekststørrelse (AA)](https://www.uutilsynet.no/wcag-standarden/144-endring-av-tekststorrelse-niva-aa/96)
+
+NB: Her må vi bestemme om vi skal si at man ikke bare skal teste med browser zoom, men også kun tekstforstørring
+
+**Når jeg endrer tekstverdier**
+- er det ikke noe innhold som forsvinner, overlapper eller på andre måter blir vanskelig å forstå 
+
+**Tips:** Bookmarklets er den enkleste måten å teste dette kravet på. Disse endrer typografiverdiene til terskelverdiene for deg. Et eksempel her: [Bookmarklet for text spacing](https://codepen.io/2kool2/pen/LYzVeLO9)
+
+NB: Er det greit å tipse om slike verktøy?
+
+[1.4.12 Tekstavstand (AA)](https://www.uutilsynet.no/wcag-standarden/1412-tekstavstand-niva-aa/146)
+
+---
+### Keyboard (gjentagende)
+Når jeg bruker tastatur
+- får komponenten en synlig fokusindikator
+- fokusindikator har 3:1 kontrast 
+- og komponenten har flere interaktive elementer, når jeg alle med tastatur
+- blir jeg ikke sittende fast 
+
+NB: Komponenter med spesielle mønster for tastatur navigasjon må ha disse definert i sine tester
+
+[1.4.11 kontrast for ikke tekstlig innhold (aa)](https://www.uutilsynet.no/wcag-standarden/1411-kontrast-ikke-tekstlig-innhold-niva-aa/145)
+
+[2.4.7 Synlig fokus (AA)](https://www.uutilsynet.no/wcag-standarden/247-synlig-fokus-niva-aa/109)
+[2.1.1 Tastatur (A)](https://www.uutilsynet.no/wcag-standarden/211-tastatur-niva/98)
+
+
+---
+## Accordion
+_Description_
+
+### Zoom
+Sett inn zoom regler når ferdig
+###
