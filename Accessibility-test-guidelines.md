@@ -1,0 +1,1 @@
+This is a page dedicated to test we do to ensure that our components follow the WCAG guidelines
