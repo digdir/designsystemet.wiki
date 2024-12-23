@@ -77,10 +77,10 @@ _Description_
 ## Details
 _Description_
 
-### Zoom
+**Zoom**
 Sett inn zoom regler når ferdig
 
-### Keyboard og navigasjon
+**Keyboard og navigasjon**
 Sett inn keyboardregler
 
 **Details åpnes når jeg trykker**
