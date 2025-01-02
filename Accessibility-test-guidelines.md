@@ -70,6 +70,10 @@ _Disse testene kan skrives mer konkrete til hver komponent_
 
 [1.4.11 Kontrast for ikke-tekstling innhold](https://www.uutilsynet.no/veiledning/1411-kontrast-ikke-tekstlig-innhold/1241)
 
+---
+### Misc
+- Target size. Det er ingen lovpålagte krav som går på hvor stor klikkflate komponenter skal ha. Men det kan komme med WCAG 2.2. Der er det lagt til et AA krav som sier at klikkbare komponenter skal ha 24x24 klikkflate. _Skal vi legge dette til som en testrutine?_
+
 ## Alert
 _Description_
 
@@ -120,7 +124,25 @@ Legg inn testrutiner her
 Blir håndtert av link komponenten? 
 
 
+## Button
 
+**Zoom**
+- Legg inn resten av zoom regler
+
+**Keyboard og navigasjon**
+Legg inn testrutiner her
+
+**Skjermleser**
+- Det blir presentert som en knapp
+- Knappeteksten blir lest opp
+
+**Kontrast**
+- Tekst i knappen har 4.5:1 kontrast til bakgrunnen
+- Noe om kontrast for selve gui elementet? 
+
+**Implementasjonstester**
+- Du har tatt stilling til om det skal være en knapp eller link. (Kanskje lenke til noe relevant her)
+- Teksten gir mening. Pek til dokumentasjon
 
 ## Details
 _Description_
