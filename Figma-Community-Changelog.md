@@ -6,6 +6,7 @@
 
 ---
 
+**Release candidates:**
 - [Figma community V1 Release candidate - 4](https://github.com/digdir/designsystemet/issues/2825) (expected January 2025)
 - [Figma community V1 Release candidate - 3](https://github.com/digdir/designsystemet/issues/2174) (November 2024)
 - [Figma community V1 Release candidate - 2](https://github.com/digdir/designsystemet/issues/2086) (July 2024)
@@ -13,6 +14,7 @@
 
 ---
 
+**Beta versions:**
 - [Figma Community 1.0.5-beta](https://github.com/digdir/designsystemet/issues/1582) (April 2024)
 - [Figma Community 1.0.4-beta](https://github.com/digdir/designsystemet/issues/1474) (February 2024)
 - [Figma Community 1.0.3-beta](https://github.com/digdir/designsystem/issues/1301) (January 2024)
