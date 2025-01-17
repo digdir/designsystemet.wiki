@@ -1,6 +1,6 @@
 
 ### Released versions to Figma Community
-- [Figma Community 1.0.2-bet] https://github.com/digdir/designsystem/issues/1300
+- [Figma Community 1.0.2-bet](https://github.com/digdir/designsystem/issues/1300)
 - [Figma Community 1.0.3-beta] https://github.com/digdir/designsystem/issues/1301
 - [Figma Community 1.0.4-beta] https://github.com/digdir/designsystemet/issues/1474
 - [Figma Community 1.0.5-beta] https://github.com/digdir/designsystemet/issues/1582
