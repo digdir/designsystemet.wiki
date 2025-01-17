@@ -1,5 +1,7 @@
 ### Released versions to Figma Community
 
+---
+
 - Figma community 1.0.0 (March 2025)
 
 ---
