@@ -1,4 +1,4 @@
-### Released versions to Figma Community
+**Released versions to Figma Community**
 
 ---
 
