@@ -1,4 +1,5 @@
-To make it easier to contribute and for ourselves to have a consistent codebase, we should document some of our coding conventions.
+To make it easier to contribute and for ourselves to have a consistent codebase,
+we should document some of our coding conventions.
 
 - Always provide ref through `forwardRef` (unless exposing a Context)
 - Always check props naming conventions on other components for consistency
