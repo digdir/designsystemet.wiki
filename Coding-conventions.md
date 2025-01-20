@@ -22,3 +22,5 @@ To make it easier to contribute and for ourselves to have a consistent codebase,
 - Use `Component.List` when listing multiple items
 - Use `background` and not `background-color` in tokens to allow setting advanced values like `linear-gradient`
 - Use `&:not([hidden]) { display:  }` around `display` to support `hidden` attribute
+- Use `--dsc` prefix for component tokens/variables
+- Use CSS property name in component tokens its applied to (ie `--dsc-button-padding-block`)
