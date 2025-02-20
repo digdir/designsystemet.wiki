@@ -2,7 +2,7 @@
 
 ---
 
-- [Figma community 1.0.0](https://github.com/digdir/designsystemet/issues/3181( (expected March 2025)
+- [Figma community 1.0.0](https://github.com/digdir/designsystemet/issues/3181) (expected March 2025)
 
 ---
 
