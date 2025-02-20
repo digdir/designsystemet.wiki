@@ -2,12 +2,12 @@
 
 ---
 
-- Figma community 1.0.0 (expected March 2025)
+- [Figma community 1.0.0](https://github.com/digdir/designsystemet/issues/3181( (expected March 2025)
 
 ---
 
 **Release candidates:**
-- [Figma community V1 Release candidate - 4](https://github.com/digdir/designsystemet/issues/2825) (expected January 2025)
+- [Figma community V1 Release candidate - 4](https://github.com/digdir/designsystemet/issues/2825) (expected February 2025)
 - [Figma community V1 Release candidate - 3](https://github.com/digdir/designsystemet/issues/2174) (November 2024)
 - [Figma community V1 Release candidate - 2](https://github.com/digdir/designsystemet/issues/2086) (July 2024)
 - [Figma community V1 Release candidate - 1](https://github.com/digdir/designsystemet/issues/1869) (May 2024)
