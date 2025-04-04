@@ -3,13 +3,13 @@
 Note: The version number of the Figma file may occasionally jump ahead. This is to ensure it reflects the current version of the Design System (code), maintaining alignment between design and implementation. The goal is to make it easier to navigate between versions, whether you're working in Figma or with code.
 
 ---
-
+**V1 releases:**
 - [Figma community 1.0.3](https://github.com/digdir/designsystemet/issues/3209) (April 2025)
 - [Figma community 1.0.0](https://github.com/digdir/designsystemet/issues/3181) (March 2025)
 
 ---
 
-**Release candidates:**
+**V1 Release candidates:**
 - [Figma community V1 Release candidate - 4](https://github.com/digdir/designsystemet/issues/2825) (February 2025)
 - [Figma community V1 Release candidate - 3](https://github.com/digdir/designsystemet/issues/2174) (November 2024)
 - [Figma community V1 Release candidate - 2](https://github.com/digdir/designsystemet/issues/2086) (July 2024)
