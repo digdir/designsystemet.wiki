@@ -47,5 +47,7 @@ Nødvendige avsnitt om hva du bør tenke på når det gjelder tekst, språk og f
 Nødvendige avsnitt om hva du bør tenke på når det gjelder tilgjengelighet/universell utforming. Nevn spesielt det som ikke kommer integrert i komponenten. Her kan vi også skrive om feller du må unngå å gå i.
 Eventuelt "Gjør dette" og "Ikke gjør dette"-eksempler, men pass på at det ikke blir gjentakelser fra tidligere.
 
+## H2 Kjente mangler (hvis tilfelle)
+
 ## H2 CSS Variabler
 
