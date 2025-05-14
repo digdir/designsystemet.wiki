@@ -21,7 +21,10 @@ Oppsummering av de ulike eksemplene og variantene, hvis nødvendig.
  ### H3 Eksempel 1
  Ett avsnitt om dette eksempelet og når det skal brukes.
 `[Eksempel]`
- + eventuelt  "Gjør dette"- og "Ikke gjør dette"-eksempler.
+
+ ### H3 Kontrollert
+ Relevant for alle komponenter som kan kontrolleres. 
+`[Eksempel]`
 
 ## H2 Retningslinjer 
 Generelt avsnitt, hva komponenten er egnet til og ikke,  eventuelt med "Gjør dette" og "Ikke gjør dette"-eksempler, men pass på at det ikke blir gjentakelser fra variant-eksemplene.
