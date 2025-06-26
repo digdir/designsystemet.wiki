@@ -56,7 +56,8 @@ Eksempel på opplevelser vi ønsker at innbyggerne skal ha i møte med oss:
 
 -------
 
-## Forum for brukskvalitet: Prinsipper for samarbeid i offentlig sektor (ikke ferdigstilt og delt)
+
+## Prinsipper for samarbeid i offentlig sektor (NB: ikke ferdigstilt og delt)
 
 [Forum for brukskvalitet](https://www.digdir.no/digitalisering-og-samordning/forum-brukskvalitet/3579) har gjennomført en temasamling der det ble startet på å definere felles prinsipper mellom flere som jobber med brukskvalitet og brukeropplevelse i offentlig sektor.
 
