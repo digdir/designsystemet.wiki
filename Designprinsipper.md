@@ -39,7 +39,6 @@ Eksempel på opplevelser vi ønsker at innbyggerne skal ha i møte med oss:
 - Digdir: [Designprinsipper Dødsfall og Arv](/pdf/designprinsipperDOA.pdf)
 - Helsenorge: [Designprinsipper for Helsenorge](/pdf/designprinsipperHelsenorge.png)
 - Entur: [Designprinsipper for Entur](https://linje.entur.no/kom-i-gang/introduksjon/designprinsipper)
-- Forum for brukskvalitet: Prinsipper for samarbeid i offentlig sektor (ikke ferdigstilt og delt)
 
 ### Utenfor Norge:
 
@@ -54,3 +53,41 @@ Eksempel på opplevelser vi ønsker at innbyggerne skal ha i møte med oss:
 - Interaction Design Foundation: [Design principles](https://www.interaction-design.org/literature/topics/design-principles)
 - Jon Yablonski: [Laws of UX](https://lawsofux.com/)
 - Netlife Blogg: [5 prinsipper for god brukeropplevelse](https://www.netlife.com/blogg/5-prinsipper-for-god-brukeropplevelse-ux)
+
+-------
+
+## Forum for brukskvalitet: Prinsipper for samarbeid i offentlig sektor (ikke ferdigstilt og delt)
+
+[Forum for brukskvalitet](https://www.digdir.no/digitalisering-og-samordning/forum-brukskvalitet/3579) har gjennomført en temasamling der det ble startet på å definere felles prinsipper mellom flere som jobber med brukskvalitet og brukeropplevelse i offentlig sektor.
+
+### Samarbeid i offentlig sektor
+
+#### Prosess
+
+- Vi tester og undersøker før vi konkluderer
+- Vi bygger konklusjoner på innsikt
+- Vi ivaretar alle, også de mest sårbare (- digital utenforståend), - funksjonsnedsettelser)
+- Vi respekterer og bruker våre kolleger og fellesskap
+- Vi bruker klarspråk som et prosessverktøy
+- Vi inkluderer alle
+- Konsistens er nøkkelen
+- Vi er empatiske
+
+#### Deling
+
+- Vi deler det vi gjør
+- Vi jobber åpent "open source"
+- Vi deler kunnskap og kompetanse
+- Vi bruker og bidrar til felles designsystem
+- Vi deler en læringstankegang
+
+#### Tverretatlig verdier
+
+- Vi anerkjenner individuelle myndighetsprestasjoner (i delte forums f.eks)
+- Vi utvanner ikke merkevarer når de deltar i "one gov" (behold identiteter)
+- Vi finansierer felles initiativ
+
+\
+\
+\
+
