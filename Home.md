@@ -1,5 +1,5 @@
 
-<img width="1017" height="337" alt="image" src="https://github.com/user-attachments/assets/3d60066b-3a3c-4880-bbd8-2a5f8fbc4e99" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/3d60066b-3a3c-4880-bbd8-2a5f8fbc4e99" />
 
 
 You can read everything about the design system at [designsystemet.no](https://designsystemet.no)
