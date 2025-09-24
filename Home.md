@@ -1,4 +1,6 @@
-![Illustrasjon - Figma community](https://github.com/digdir/designsystem/assets/1464915/9c794172-c4e9-41c3-bce2-0fe1bebca43b)
+
+<img width="1017" height="337" alt="image" src="https://github.com/user-attachments/assets/3d60066b-3a3c-4880-bbd8-2a5f8fbc4e99" />
+
 
 You can read everything about the design system at [designsystemet.no](https://designsystemet.no)
 
