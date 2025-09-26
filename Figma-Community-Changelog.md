@@ -4,6 +4,7 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
 
 ---
 **V1 releases:**
+- [Figma community v1.6.0](https://github.com/digdir/designsystemet/issues/3685) (September 2025)
 - [Figma community v1.0.8](https://github.com/digdir/designsystemet/issues/3425) (June 2025)
 - [Figma community v1.0.3](https://github.com/digdir/designsystemet/issues/3209) (April 2025)
 - [Figma community v1.0.0](https://github.com/digdir/designsystemet/issues/3181) (March 2025)
