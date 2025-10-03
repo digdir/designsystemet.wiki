@@ -1,7 +1,6 @@
 
 ## Figma
 
-
 ***
 **(02.10.25) Spørsmål: Er det rett at Storybook har en Label komponent, men ikke Figma filen? Vil gjerne bruke Label i Figma der den er bruk i Storybooks, men er usikker på om det er en grunn til at det er satt opp slik?**
 
@@ -14,5 +13,13 @@ Ulempen med dette valget er at man ikke kan styre styling på tvers av alle labe
 
 Det står info om stylingen til label, description og legend på siden med typografi komponenter i Figma filen.
 <img width="720" height="606" alt="image" src="https://github.com/user-attachments/assets/21d37c2e-a320-426f-8502-d66a46207e9e" />
+
+***
+
+## Designvalg 
+
+**(29.10.25) Spørsmål: Er det meningen at det skal dukke opp to feilmeldinger når det blir brukt counter og errormessage på TextField?**
+
+Svar: Ja, det er hensikten for å tydeliggjøre at det er to ulike feil og to ting du må rette opp før du kan gå videre. Den ene feilen kan f.eks være at du har brukt ugyldige tegn, mens den andre forteller deg at du har for mange tegn. De er gjort ganske fremtrendende for å tydeliggjøre hvorfor du ikke kan komme videre/sende inn.
 
 ***
