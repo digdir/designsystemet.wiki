@@ -8,9 +8,7 @@
 Svar: 
 Ja, vi gjorde Label i Figma om til rene tekstelementer i en tidligere versjon. Det er fortsatt stylet likt som i Storybook og representerer det samme. Dette er gjort for at komponentene i Figma skal beholde overstyringer mer konsekvent. Vi har erfart at instanser av andre komponenter som ligger i en komponent kan skape problemer når man bytter mellom varianter og når man swapper. 
 
-Du kan se i videoen under at det nesten fungerer nå:
-https://github.com/user-attachments/assets/d56f27a3-c540-4c46-9eb7-ba63f636d970
-
+Du kan se i denne videoen at det nesten fungerer nå: https://github.com/user-attachments/assets/d56f27a3-c540-4c46-9eb7-ba63f636d970
 
 Ulempen med dette valget er at man ikke kan styre styling på tvers av alle labels et sted i filen.
 
