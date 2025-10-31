@@ -1,2 +1,2 @@
 # Dokumentasjon
-<a href="/tilgjengeligheit">tilgjengeligheit</a>
+<a href="https://designsystemet.no/tilgjengeligheit">tilgjengeligheit</a>
