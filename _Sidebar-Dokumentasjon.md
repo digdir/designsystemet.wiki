@@ -1,1 +1,1 @@
-dok
+<a href="designsystemet.no">designsystemet.no</a>
