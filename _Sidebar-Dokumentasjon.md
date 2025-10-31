@@ -1,2 +1,2 @@
 # Dokumentasjon
-<a href="designsystemet.no">designsystemet.no</a>
+<a href="/tilgjengeligheit">tilgjengeligheit</a>
