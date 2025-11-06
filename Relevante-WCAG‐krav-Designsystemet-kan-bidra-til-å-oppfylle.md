@@ -1,37 +1,39 @@
 Mange av kravene som gjentas som brudd i tilgjengelighetserklæringene, er brudd som et designsystem vil redusere, enten direkte gjennom komponentene eller gjennom retningslinjer og verktøy. Når man tar i bruk designsystemet er det mye som må bli satt opp selv, og om man ikke har fokus på UU vil man fortsatt ikke gjøre produktet tilgjengelig selv om komponentene er det. 
 
-**1.1.1 Ikke-tekstlig innhold (Nivå A)**
-Alle ikoner og bilder som er en del av våre komponenter vil inneholde alternative tekster. 
 
-> Jeg tror ikke dette kravet vil bli løst med designsystemet. Bilder, ikoner og andre visuelle elementer vil bli brukt utenfor våre komponenter. Om disse problemene oppdages burde vi henvise til Tilsynets retningslinjer
+-----
+
+## Krav som Designsystemet bidrar til å løse 
+
+**1.1.1 Ikke-tekstlig innhold (Nivå A)**
+Alle ikoner og bilder som er en del av våre komponenter inneholder alternative tekster. For visuelle elementer som er implementert utenfor våre komponenter må alternativ tekst løses på andre måter.
 
 **1.3.1 Informasjon og relasjoner (Nivå A)**
-Alle våre komponenter bruker semantisk HTML for å presentere informasjon. Dette er den beste måten for å gjøre innhold tilgjengelig for hjelpemidler. Om vi må bygge komponenter utenfor dette, vil vi bruke aria i henhold til dokumentasjonen. _Få hjelp til å formulere denne_
+Alle våre komponenter bruker semantisk HTML for å presentere informasjon. Dette er den beste måten å gjøre innhold tilgjengelig for hjelpemidler på. Om vi må bygge komponenter utenfor dette, vil vi bruke aria i henhold til dokumentasjonen.
 
 **1.4.3 Kontrast (minimum, Nivå AA) og 1.4.11 Kontrast for ikke tekstlig innhold (Nivå AA)**
-Vi har god nok kontrast mellom bakgrunn og tekst (og andre relevante elementer) i vår standard løsning. Vi vil legge opp til et system som skal ivareta dette når andre tar i bruk systemet og legger inn egne farger. 
+Vi har god nok kontrast mellom bakgrunn og tekst (og andre relevante elementer) i vår standard løsning. Vi er også i ferd med å lage et system som skal ivareta kontrastkrav når man legger inn egne farger.
 
 **2.1.1 Tastatur (Nivå A) og 2.1.2 Ingen tastaturfelle (Nivå A)**
-Vi tester at all funksjonalitet på komponenter er mulig ved hjelp av tastatur. På komponenter som ikke er basert på native HTML vil vi legge til rette for å følge spesifisering gjort av W3C for tastaturnavigasjon. [W3C Patterns
-](https://www.w3.org/WAI/ARIA/apg/patterns/)
+All funksjonalitet bygget på komponenter er mulig å nå ved hjelp av tastatur. På komponenter som ikke er basert på native HTML legger vi til rette for å følge spesifisering gjort av W3C for tastaturnavigasjon. [W3C Patterns](https://www.w3.org/WAI/ARIA/apg/patterns/)
 
 **2.4.1 Hoppe over blokker (Nivå A)**
-Vi vil leverer en egen komponent som vil bruke fokusvisningen vår slik at knappen blir tydelig også visuelt. 
+Vi har laget en egen komponent som vil bruke fokusvisningen vår slik at knappen blir tydelig også visuelt. 
 
 **2.4.3 Fokusrekkefølge (Nivå A)**
-Rekkefølgen inne i våre komponenter vil bli testet slik at vi vet at rekkefølgen blir riktig.
+Rekkefølgen inne i våre komponenter tester vi for å sikre at rekkefølgen blir riktig.
 
 **2.4.7 Synlig fokus (Nivå AA)**
-Vi har sammarbeidet med Brreg i å lage en fokusvisning som skal ha god synlighet uavhengig av bakgrunn. Denne skal også bestå [2.4.13:Focus Appearance (Level AAA) ](https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html) Som kan komme i WCAG 2.2 
+Vi har samarbeidet med Brreg om å lage en fokusvisning som skal ha god synlighet uavhengig av bakgrunn. Den består også [2.4.13:Focus Appearance (Level AAA) ](https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html) Som kan komme i WCAG 2.2.
 
 **3.3.1 Identifikasjon av feil (Nivå A)**
-Relevante komponenter har feilmelding som en del av komponenten. Hvordan det kan løses i en større skjemasammenheng burde være en del av dokumentasjonen/guidelines
+Relevante komponenter har feilmelding innebygget i komponenten. Hvordan det kan løses i en større skjemasammenheng burde være en del av dokumentasjonen/guidelines
 
 **3.3.2 Ledetekster eller instruksjoner (Nivå A)**
-Ledetekster er en del av våre skjemakomponenter og blir vist direkte over feltet. 
+Ledetekster er en del av våre skjemakomponenter og vises direkte over feltet. 
 
 **4.1.2 Navn, rolle, verdi (Nivå A)**
-Alle våre komponenter har navn og rolle bestemt i koden. Der det er mulig vil vi bruke standard HTML, ellers vil vi bruke aria for å beskrive komponentene i henhold til dokumentasjonen.
+Alle våre komponenter har navn og rolle bestemt i koden. Der det er mulig bruker vi standard HTML, ellers bruker vi aria for å beskrive komponentene i henhold til dokumentasjonen.
 
 **1.3.5 Identifiser formål med inndata (Nivå AA)**
 Ikke løst gjennom komponentene våre i seg selv, men vi vil opplyse om dette i retningslinjene for relevante komponenter.
@@ -40,7 +42,7 @@ Ikke løst gjennom komponentene våre i seg selv, men vi vil opplyse om dette i 
 Det vil være fornuftig for oss å legge inn info om dette i retningslinjene til lenke komponenten. 
 
 **2.4.6 Overskrifter og ledetekster (Nivå AA)**
-I sammenheng med at vi kommer til å tilby mye skjemakomponenter burde vi nok vurdere å lenke til retningslinjer for gode ledetekster. Enten om vi skriver en artikkel om dette eller lenker til UUTilsynets guider for dette
+Siden vi skal tilby mange skjemakomponenter bør vi nok vurdere å lenke til retningslinjer for gode ledetekster. Enten skrive en artikkel om dette eller lenke til UUTilsynets guider.
 
 **3.3.3 Forslag ved feil (Nivå AA)**
 Naturlig del av mønster for feilmeldinger i skjema eller henvisning til UUTilsynets informasjon om dette.
@@ -50,10 +52,9 @@ Naturlig del av mønster for feilmeldinger i skjema eller henvisning til UUTilsy
 Vi har lite animasjon, men vi har noe. For eksempel våre loadere er animert og details (trekkspill) har en animasjon når de åpnes/lukkes. Vi bruker `prefers-reduced-motion` som er beskrevet som teknikker i WCAG 2.2 kravet [Animation from Interactions (Level AAA) ](https://www.w3.org/WAI/WCAG21/Understanding/animation-from-interactions.html) Det er også en uklarhet / diskusjon internasjonalt hvordan denne teknikken berører kravet 2.2.2 Pause, stopp, skjul (Nivå A) [Eksempel på WCAGs Github](https://github.com/w3c/wcag/issues/4319). Vi forholder oss til tolkningen til UUTilsynet som ikke åpner for at denne teknikken er god nok for 2.2.2. Men det er uansett en funksjon utviklere og designere burde bli bedre kjent med. At animasjoner vi lager respekterer valget brukeren har tatt på sitt operativsystem er en fordel. Vi bruker det i våre komponenter og forklarer det i dokumentasjonen vår. Denne teknikken kan kombineres med for eksempel knapper i grensesnittet for å skru av animasjoner slik at man både respekterer brukerens innstillinger og samtidig gir mulighet til å skru det av eksplisitt om man ikke kjenner til denne innstillingen. Vi har for eksempel løst det slik på vår landingsside. 
 
 
-
 -----
 
-## Krav Designsystemet ikke berører 
+## Krav som Designsystemet ikke berører 
 
 - 1.2.1 Bare lyd og bare video (forhåndsinnspilt) (Nivå A)
 - 1.2.2 Teksting (forhåndsinnspilt) (Nivå A)
@@ -65,5 +66,6 @@ Vi har lite animasjon, men vi har noe. For eksempel våre loadere er animert og 
 
 
 -----
-Relevante kilder:
+
+## Relevante kilder
 - https://noti.st/khawk27/8oOH4J/using-design-tokens-to-up-your-accessibility-game#sEDArrF
