@@ -1,17 +1,6 @@
-This is a draft
+Relevante krav i regelverket som Designsystemet kan bidra til å oppfylle. 
 
-What should this page contain?
-- Our accessiblity statement
-- Testing guidelines
-- WCAG guidelines that are important in relation to a designsystem
-
-The text below is from an analysis on what requirements we believe a design system will help the consumers uphold. Will be condenced and written in english
-
------
-
-Many of the requirements that are repeated as violations in the accessibility statements are violations that a design system will minimize either directly through its components or through guidelines and tools. 
-
-Dette gjelder kun for komponentene våre. Når man tar i bruk designsystemet er det mye som må bli satt opp selv, og om man ikke har fokus på UU vil man fortsatt ikke gjøre produktet tilgjengelig selv om komponentene er det. Det er derfor viktig at vi skriver gode retningslinjer, har et samarbeid hvor man kan be om hjelp/sette fokus på tema og henvise til retningslinjene til UUTilsynet. Nedenfor vil jeg kun fokusere på komponentene og våre retningslinjer.  
+Mange av kravene som gjentas som brudd i tilgjengelighetserklæringene, er brudd som et designsystem vil redusere, enten direkte gjennom komponentene eller gjennom retningslinjer og verktøy. Når man tar i bruk designsystemet er det mye som må bli satt opp selv, og om man ikke har fokus på UU vil man fortsatt ikke gjøre produktet tilgjengelig selv om komponentene er det. Det er derfor viktig at vi skriver gode retningslinjer, har et samarbeid hvor man kan be om hjelp/sette fokus på tema og henvise til retningslinjene til UUTilsynet. Nedenfor vil jeg kun fokusere på komponentene og våre retningslinjer.  
 
 > Vanlige feil i følge [tilgjengelighetserklæringene](https://www.uutilsynet.no/statistikk-og-rapporter/status-tilgjengelegheitserklaeringar/1800)
 1.1.1 Tekstalternativ til Ikkje-tekstleg innhald
