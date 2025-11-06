@@ -1,6 +1,6 @@
 Relevante krav i regelverket som Designsystemet kan bidra til å oppfylle. 
 
-Mange av kravene som gjentas som brudd i tilgjengelighetserklæringene, er brudd som et designsystem vil redusere, enten direkte gjennom komponentene eller gjennom retningslinjer og verktøy. Når man tar i bruk designsystemet er det mye som må bli satt opp selv, og om man ikke har fokus på UU vil man fortsatt ikke gjøre produktet tilgjengelig selv om komponentene er det. Det er derfor viktig at vi skriver gode retningslinjer, har et samarbeid hvor man kan be om hjelp/sette fokus på tema og henvise til retningslinjene til UUTilsynet. Nedenfor vil jeg kun fokusere på komponentene og våre retningslinjer.  
+Mange av kravene som gjentas som brudd i tilgjengelighetserklæringene, er brudd som et designsystem vil redusere, enten direkte gjennom komponentene eller gjennom retningslinjer og verktøy. Når man tar i bruk designsystemet er det mye som må bli satt opp selv, og om man ikke har fokus på UU vil man fortsatt ikke gjøre produktet tilgjengelig selv om komponentene er det. 
 
 **1.1.1 Ikke-tekstlig innhold (Nivå A)**
 Alle ikoner og bilder som er en del av våre komponenter vil inneholde alternative tekster. 
@@ -51,30 +51,24 @@ I sammenheng med at vi kommer til å tilby mye skjemakomponenter burde vi nok vu
 Naturlig del av mønster for feilmeldinger i skjema eller henvisning til UUTilsynets informasjon om dette.
 
 
+## animasjon // Vurder å flytt denne opp som et krav hvor designsystemet hjelper
+Vi har lite animasjon, men vi har noe. For eksempel våre loadere er animert og details (trekkspill) har en animasjon når de åpnes/lukkes. Vi bruker `prefers-reduced-motion` som er beskrevet som teknikker i WCAG 2.2 kravet [Animation from Interactions (Level AAA) ](https://www.w3.org/WAI/WCAG21/Understanding/animation-from-interactions.html) Det er også en uklarhet / diskusjon internasjonalt hvordan denne teknikken berører kravet 2.2.2 Pause, stopp, skjul (Nivå A) [Eksempel på WCAGs Github](https://github.com/w3c/wcag/issues/4319). Vi forholder oss til tolkningen til UUTilsynet som ikke åpner for at denne teknikken er god nok for 2.2.2. Men det er uansett en funksjon utviklere og designere burde bli bedre kjent med. At animasjoner vi lager respekterer valget brukeren har tatt på sitt operativsystem er en fordel. Vi bruker det i våre komponenter og forklarer det i dokumentasjonen vår. Denne teknikken kan kombineres med for eksempel knapper i grensesnittet for å skru av animasjoner slik at man både respekterer brukerens innstillinger og samtidig gir mulighet til å skru det av eksplisitt om man ikke kjenner til denne innstillingen. Vi har for eksempel løst det slik på vår landingsside. 
+
+
+
 -----
-Her er områder Designsystemet ikke berører. Om det er punkter vi har tatt tiltak på vil det være nevnt
 
-## Video / teksting / lyd
-Vi har per nå ingen video komponent og bruker selv [<video>](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/video#accessibility) på designsystemet.no. Ingen av våre komponenter har video eller lyd som kjernefunksjon. Men mange av våre komponenter grupperer elementer, så de brukere kan legge til hvilken som helst elementer de vil. Vi har for eksempel eksempel på video i Card komponenten vår. 
+## Krav Designsystemet ikke berører 
 
-Vi har fått inn behov for video/lyd komponent, men det er ikke noe vi har tatt opp til vurdering enda. [Innmeldt behov](https://github.com/digdir/designsystemet/discussions/2136)
-
-### Relevante krav 
 - 1.2.1 Bare lyd og bare video (forhåndsinnspilt) (Nivå A)
 - 1.2.2 Teksting (forhåndsinnspilt) (Nivå A)
 - 1.2.5 Synstolking (forhåndsinnspilt) (Nivå AA)
 - 1.4.2 Styring av lyd (Nivå A)
 
-## animasjon // Vurder å flytt denne opp som et krav hvor designsystemet hjelper
-Vi har lite animasjon, men vi har noe. For eksempel våre loadere er animert og details (trekkspill) har en animasjon når de åpnes/lukkes. Vi bruker `prefers-reduced-motion` som er beskrevet som teknikker i WCAG 2.2 kravet [Animation from Interactions (Level AAA) ](https://www.w3.org/WAI/WCAG21/Understanding/animation-from-interactions.html) Det er også en uklarhet / diskusjon internasjonalt hvordan denne teknikken berører kravet 2.2.2 Pause, stopp, skjul (Nivå A) [Eksempel på WCAGs Github](https://github.com/w3c/wcag/issues/4319). Vi forholder oss til tolkningen til UUTilsynet som ikke åpner for at denne teknikken er god nok for 2.2.2. Men det er uansett en funksjon utviklere og designere burde bli bedre kjent med. At animasjoner vi lager respekterer valget brukeren har tatt på sitt operativsystem er en fordel. Vi bruker det i våre komponenter og forklarer det i dokumentasjonen vår. Denne teknikken kan kombineres med for eksempel knapper i grensesnittet for å skru av animasjoner slik at man både respekterer brukerens innstillinger og samtidig gir mulighet til å skru det av eksplisitt om man ikke kjenner til denne innstillingen. Vi har for eksempel løst det slik på vår landingsside. 
-
-### Relevante krav
 - 2.2.2 Pause, stopp, skjul (Nivå A)
 - 2.3.1 Terskelverdi på maksimalt tre glimt (Nivå A)
 
 
 -----
-
-
-Relevant:
+Relevante kilder:
 - https://noti.st/khawk27/8oOH4J/using-design-tokens-to-up-your-accessibility-game#sEDArrF
