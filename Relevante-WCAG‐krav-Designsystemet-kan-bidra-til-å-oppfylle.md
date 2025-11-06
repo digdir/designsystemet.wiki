@@ -2,20 +2,6 @@ Relevante krav i regelverket som Designsystemet kan bidra til å oppfylle.
 
 Mange av kravene som gjentas som brudd i tilgjengelighetserklæringene, er brudd som et designsystem vil redusere, enten direkte gjennom komponentene eller gjennom retningslinjer og verktøy. Når man tar i bruk designsystemet er det mye som må bli satt opp selv, og om man ikke har fokus på UU vil man fortsatt ikke gjøre produktet tilgjengelig selv om komponentene er det. Det er derfor viktig at vi skriver gode retningslinjer, har et samarbeid hvor man kan be om hjelp/sette fokus på tema og henvise til retningslinjene til UUTilsynet. Nedenfor vil jeg kun fokusere på komponentene og våre retningslinjer.  
 
-> Vanlige feil i følge [tilgjengelighetserklæringene](https://www.uutilsynet.no/statistikk-og-rapporter/status-tilgjengelegheitserklaeringar/1800)
-1.1.1 Tekstalternativ til Ikkje-tekstleg innhald
-1.4.11 Kontrast for ikkje-tekstlig innhold
-1.3.1 Informasjon og relasjonar
-4.1.1 Parsing (oppdeling)
-4.1.2 Namn, rolle, verdi
-2.1.1 Alt innhald er tilgjengeleg med tastatur
-2.4.7 Synleg fokus ved tastaturnavigasjon
-1.4.3 Kontrast mellom tekst og bakgrunn
-
-### Suksess kriterier vi ønsker å trekke frem som vil bli påvirket av designsystemet
-
-> Dette er ikke en dyp analyse av hvilken krav et designsystem vil minimere antall feil på, det er mer et forsøk på belyse viktige krav vi vil ivareta i komponentene våre. Det er flere krav som ikke er nevnt her som vi også selvfølgelig vil teste å passe på at komponentene overholder. 
-
 **1.1.1 Ikke-tekstlig innhold (Nivå A)**
 Alle ikoner og bilder som er en del av våre komponenter vil inneholde alternative tekster. 
 
