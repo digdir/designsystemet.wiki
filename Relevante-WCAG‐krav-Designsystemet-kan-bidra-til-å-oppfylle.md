@@ -35,9 +35,6 @@ Ledetekster er en del av våre skjemakomponenter og blir vist direkte over felte
 **4.1.2 Navn, rolle, verdi (Nivå A)**
 Alle våre komponenter har navn og rolle bestemt i koden. Der det er mulig vil vi bruke standard HTML, ellers vil vi bruke aria for å beskrive komponentene i henhold til dokumentasjonen.
 
-### Retningslinjer 
-Det vil være noen WCAG krav det vil være naturlig at vi skriver om i dokumentasjonen til komponentene. Vi må se på om det er nødvendig at vi skriver retningslinjer her eller om vi skal henvise til UUTilsynet. 
-
 **1.3.5 Identifiser formål med inndata (Nivå AA)**
 Ikke løst gjennom komponentene våre i seg selv, men vi vil opplyse om dette i retningslinjene for relevante komponenter.
 
