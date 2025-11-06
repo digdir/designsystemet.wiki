@@ -1,5 +1,3 @@
-Relevante krav i regelverket som Designsystemet kan bidra til å oppfylle. 
-
 Mange av kravene som gjentas som brudd i tilgjengelighetserklæringene, er brudd som et designsystem vil redusere, enten direkte gjennom komponentene eller gjennom retningslinjer og verktøy. Når man tar i bruk designsystemet er det mye som må bli satt opp selv, og om man ikke har fokus på UU vil man fortsatt ikke gjøre produktet tilgjengelig selv om komponentene er det. 
 
 **1.1.1 Ikke-tekstlig innhold (Nivå A)**
