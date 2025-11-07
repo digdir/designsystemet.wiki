@@ -11,6 +11,17 @@ Alle ikoner og bilder som er en del av våre komponenter inneholder alternative 
 **1.3.1 Informasjon og relasjoner (Nivå A)**
 Alle våre komponenter bruker semantisk HTML for å presentere informasjon. Dette er den beste måten å gjøre innhold tilgjengelig for hjelpemidler på. Om vi må bygge komponenter utenfor dette, vil vi bruke aria i henhold til dokumentasjonen.
 
+**1.3.2 Meningsfylt rekkefølge (Nivå A)**
+TBD
+
+**1.3.3 Sensoriske egenskaper**
+TBD
+
+**1.3.4 Visningsretning**
+TBD
+
+
+
 **1.4.3 Kontrast (minimum, Nivå AA) og 1.4.11 Kontrast for ikke tekstlig innhold (Nivå AA)**
 Vi har god nok kontrast mellom bakgrunn og tekst (og andre relevante elementer) i vår standard løsning. Vi er også i ferd med å lage et system som skal ivareta kontrastkrav når man legger inn egne farger.
 
