@@ -20,6 +20,9 @@ TBD
 **1.3.4 Visningsretning**\
 TBD
 
+**1.3.5 Identifiser formål med inndata (Nivå AA)**\
+Ikke løst gjennom komponentene våre i seg selv, men vi vil opplyse om dette i retningslinjene for relevante komponenter.
+
 **1.4.1 Bruk av farge**\
 TBD
 
@@ -62,30 +65,69 @@ TBD
 **2.4.3 Fokusrekkefølge (Nivå A)**\
 Rekkefølgen inne i våre komponenter tester vi for å sikre at rekkefølgen blir riktig.
 
+**2.4.4 Formål med lenke (i kontekst, Nivå A)**\
+Det vil være fornuftig for oss å legge inn info om dette i retningslinjene til lenke komponenten.
+
+**2.4.5 Flere måter å navigere på**\
+TBD
+
+**2.4.6 Overskrifter og ledetekster (Nivå AA)**\
+Siden vi skal tilby mange skjemakomponenter bør vi nok vurdere å lenke til retningslinjer for gode ledetekster. Enten skrive en artikkel om dette eller lenke til UUTilsynets guider.
+
 **2.4.7 Synlig fokus (Nivå AA)**\
 Vi har samarbeidet med Brreg om å lage en fokusvisning som skal ha god synlighet uavhengig av bakgrunn. Den består også [2.4.13:Focus Appearance (Level AAA) ](https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html) Som kan komme i WCAG 2.2.
+
+**2.5.1 Pekerbevegelser**\
+TBD
+
+**2.5.2 Pekeravbrytelse**\
+TBD
+
+**2.5.3 Ledetekst i navn**\
+TBD
+
+**2.5.4 Bevegelsesaktivering**\
+TBD
+
+**3.1.1 Språk på siden**\
+TBD
+
+**3.1.2 Språk på deler av innhold**\
+TBD
+
+**3.2.1 Fokus**\
+TBD
+
+**
+3.2.2 Inndata**\
+TBD
+
+**3.2.3 Konsekvent navigering**\
+TBD
+
+**3.2.4 Konsekvent identifikasjon**\
+TBD
 
 **3.3.1 Identifikasjon av feil (Nivå A)**\
 Relevante komponenter har feilmelding innebygget i komponenten. Hvordan det kan løses i en større skjemasammenheng burde være en del av dokumentasjonen/guidelines
 
 **3.3.2 Ledetekster eller instruksjoner (Nivå A)**\
-Ledetekster er en del av våre skjemakomponenter og vises direkte over feltet. 
-
-**4.1.2 Navn, rolle, verdi (Nivå A)**\
-Alle våre komponenter har navn og rolle bestemt i koden. Der det er mulig bruker vi standard HTML, ellers bruker vi aria for å beskrive komponentene i henhold til dokumentasjonen.
-
-**1.3.5 Identifiser formål med inndata (Nivå AA)**\
-Ikke løst gjennom komponentene våre i seg selv, men vi vil opplyse om dette i retningslinjene for relevante komponenter.
-
-**2.4.4 Formål med lenke (i kontekst, Nivå A)**\
-Det vil være fornuftig for oss å legge inn info om dette i retningslinjene til lenke komponenten. 
-
-**2.4.6 Overskrifter og ledetekster (Nivå AA)**\
-Siden vi skal tilby mange skjemakomponenter bør vi nok vurdere å lenke til retningslinjer for gode ledetekster. Enten skrive en artikkel om dette eller lenke til UUTilsynets guider.
+Ledetekster er en del av våre skjemakomponenter og vises direkte over feltet.
 
 **3.3.3 Forslag ved feil (Nivå AA)**\
 Naturlig del av mønster for feilmeldinger i skjema eller henvisning til UUTilsynets informasjon om dette.
 
+**3.3.4 Forhindring av feil (juridiske feil, økonomiske feil, datafeil)**\
+TBD
+
+**4.1.1 Parsing (oppdeling)**\
+TBD
+
+**4.1.2 Navn, rolle, verdi (Nivå A)**\
+Alle våre komponenter har navn og rolle bestemt i koden. Der det er mulig bruker vi standard HTML, ellers bruker vi aria for å beskrive komponentene i henhold til dokumentasjonen.
+
+**4.1.3 Statusbeskjeder**\
+TBD
 
 ## animasjon // Vurder å flytt denne opp som et krav hvor designsystemet hjelper
 Vi har lite animasjon, men vi har noe. For eksempel våre loadere er animert og details (trekkspill) har en animasjon når de åpnes/lukkes. Vi bruker `prefers-reduced-motion` som er beskrevet som teknikker i WCAG 2.2 kravet [Animation from Interactions (Level AAA) ](https://www.w3.org/WAI/WCAG21/Understanding/animation-from-interactions.html) Det er også en uklarhet / diskusjon internasjonalt hvordan denne teknikken berører kravet 2.2.2 Pause, stopp, skjul (Nivå A) [Eksempel på WCAGs Github](https://github.com/w3c/wcag/issues/4319). Vi forholder oss til tolkningen til UUTilsynet som ikke åpner for at denne teknikken er god nok for 2.2.2. Men det er uansett en funksjon utviklere og designere burde bli bedre kjent med. At animasjoner vi lager respekterer valget brukeren har tatt på sitt operativsystem er en fordel. Vi bruker det i våre komponenter og forklarer det i dokumentasjonen vår. Denne teknikken kan kombineres med for eksempel knapper i grensesnittet for å skru av animasjoner slik at man både respekterer brukerens innstillinger og samtidig gir mulighet til å skru det av eksplisitt om man ikke kjenner til denne innstillingen. Vi har for eksempel løst det slik på vår landingsside. 
