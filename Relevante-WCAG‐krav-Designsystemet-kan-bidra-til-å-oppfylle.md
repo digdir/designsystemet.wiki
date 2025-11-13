@@ -5,16 +5,16 @@ Mange av kravene som gjentas som brudd i tilgjengelighetserklæringene, er brudd
 
 ## Krav som Designsystemet bidrar til å løse 
 
-**1.1.1 Ikke-tekstlig innhold (Nivå A)**
+**1.1.1 Ikke-tekstlig innhold (Nivå A)**\
 Alle ikoner og bilder som er en del av våre komponenter inneholder alternative tekster. For visuelle elementer som er implementert utenfor våre komponenter må alternativ tekst løses på andre måter.
 
-**1.3.1 Informasjon og relasjoner (Nivå A)**
+**1.3.1 Informasjon og relasjoner (Nivå A)**\
 Alle våre komponenter bruker semantisk HTML for å presentere informasjon. Dette er den beste måten å gjøre innhold tilgjengelig for hjelpemidler på. Om vi må bygge komponenter utenfor dette, vil vi bruke aria i henhold til dokumentasjonen.
 
-**1.3.2 Meningsfylt rekkefølge (Nivå A)**
+**1.3.2 Meningsfylt rekkefølge (Nivå A)**\
 TBD
 
-**1.3.3 Sensoriske egenskaper**
+**1.3.3 Sensoriske egenskaper**\
 TBD
 
 **1.3.4 Visningsretning**
@@ -44,8 +44,7 @@ TBD
 **1.4.13 Pekerfølsomt innhold eller innhold ved tastaturfokus**
 TBD
 
-**2.1.1 Tastatur (Nivå A)\
-2.1.2 Ingen tastaturfelle (Nivå A)**
+**2.1.1 Tastatur (Nivå A) + 2.1.2 Ingen tastaturfelle (Nivå A)**
 All funksjonalitet bygget på komponenter er mulig å nå ved hjelp av tastatur. På komponenter som ikke er basert på native HTML legger vi til rette for å følge spesifisering gjort av W3C for tastaturnavigasjon. [W3C Patterns](https://www.w3.org/WAI/ARIA/apg/patterns/)
 
 **2.1.4 Hurtigtaster som består av ett tegn**
