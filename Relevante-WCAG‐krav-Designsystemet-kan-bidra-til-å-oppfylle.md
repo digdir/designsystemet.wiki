@@ -17,73 +17,73 @@ TBD
 **1.3.3 Sensoriske egenskaper**\
 TBD
 
-**1.3.4 Visningsretning**
+**1.3.4 Visningsretning**\
 TBD
 
-**1.4.1 Bruk av farge**
+**1.4.1 Bruk av farge**\
 TBD
 
-**1.4.3 Kontrast (minimum, Nivå AA) og 1.4.11 Kontrast for ikke tekstlig innhold (Nivå AA)**
+**1.4.3 Kontrast (minimum, Nivå AA) og 1.4.11 Kontrast for ikke tekstlig innhold (Nivå AA)**\
 Vi har god nok kontrast mellom bakgrunn og tekst (og andre relevante elementer) i vår standard løsning. Vi er også i ferd med å lage et system som skal ivareta kontrastkrav når man legger inn egne farger.
 
-**1.4.4 Endring av tekststørrelse**
+**1.4.4 Endring av tekststørrelse**\
 TBD
 
-**1.4.5 Bilder av tekst**
+**1.4.5 Bilder av tekst**\
 TBD
 
-**1.4.10 Dynamisk tilpasning (Reflow)**
+**1.4.10 Dynamisk tilpasning (Reflow)**\
 TBD
 
-**1.4.11 Kontrast for ikke-tekstlig innhold**
+**1.4.11 Kontrast for ikke-tekstlig innhold**\
 TBD
 
-**1.4.12 Tekstavstand**
+**1.4.12 Tekstavstand**\
 TBD
 
-**1.4.13 Pekerfølsomt innhold eller innhold ved tastaturfokus**
+**1.4.13 Pekerfølsomt innhold eller innhold ved tastaturfokus**\
 TBD
 
-**2.1.1 Tastatur (Nivå A) + 2.1.2 Ingen tastaturfelle (Nivå A)**
+**2.1.1 Tastatur (Nivå A) + 2.1.2 Ingen tastaturfelle (Nivå A)**\
 All funksjonalitet bygget på komponenter er mulig å nå ved hjelp av tastatur. På komponenter som ikke er basert på native HTML legger vi til rette for å følge spesifisering gjort av W3C for tastaturnavigasjon. [W3C Patterns](https://www.w3.org/WAI/ARIA/apg/patterns/)
 
-**2.1.4 Hurtigtaster som består av ett tegn**
+**2.1.4 Hurtigtaster som består av ett tegn**\
 TBD
 
-**2.2.1 Justerbar hastighet**
+**2.2.1 Justerbar hastighet**\
 TBD
 
-**2.4.1 Hoppe over blokker (Nivå A)**
+**2.4.1 Hoppe over blokker (Nivå A)**\
 Vi har laget en egen komponent som vil bruke fokusvisningen vår slik at knappen blir tydelig også visuelt. 
 
-**2.4.2 Sidetitler**
+**2.4.2 Sidetitler**\
 TBD
 
-**2.4.3 Fokusrekkefølge (Nivå A)**
+**2.4.3 Fokusrekkefølge (Nivå A)**\
 Rekkefølgen inne i våre komponenter tester vi for å sikre at rekkefølgen blir riktig.
 
-**2.4.7 Synlig fokus (Nivå AA)**
+**2.4.7 Synlig fokus (Nivå AA)**\
 Vi har samarbeidet med Brreg om å lage en fokusvisning som skal ha god synlighet uavhengig av bakgrunn. Den består også [2.4.13:Focus Appearance (Level AAA) ](https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html) Som kan komme i WCAG 2.2.
 
-**3.3.1 Identifikasjon av feil (Nivå A)**
+**3.3.1 Identifikasjon av feil (Nivå A)**\
 Relevante komponenter har feilmelding innebygget i komponenten. Hvordan det kan løses i en større skjemasammenheng burde være en del av dokumentasjonen/guidelines
 
-**3.3.2 Ledetekster eller instruksjoner (Nivå A)**
+**3.3.2 Ledetekster eller instruksjoner (Nivå A)**\
 Ledetekster er en del av våre skjemakomponenter og vises direkte over feltet. 
 
-**4.1.2 Navn, rolle, verdi (Nivå A)**
+**4.1.2 Navn, rolle, verdi (Nivå A)**\
 Alle våre komponenter har navn og rolle bestemt i koden. Der det er mulig bruker vi standard HTML, ellers bruker vi aria for å beskrive komponentene i henhold til dokumentasjonen.
 
-**1.3.5 Identifiser formål med inndata (Nivå AA)**
+**1.3.5 Identifiser formål med inndata (Nivå AA)**\
 Ikke løst gjennom komponentene våre i seg selv, men vi vil opplyse om dette i retningslinjene for relevante komponenter.
 
-**2.4.4 Formål med lenke (i kontekst, Nivå A)**
+**2.4.4 Formål med lenke (i kontekst, Nivå A)**\
 Det vil være fornuftig for oss å legge inn info om dette i retningslinjene til lenke komponenten. 
 
-**2.4.6 Overskrifter og ledetekster (Nivå AA)**
+**2.4.6 Overskrifter og ledetekster (Nivå AA)**\
 Siden vi skal tilby mange skjemakomponenter bør vi nok vurdere å lenke til retningslinjer for gode ledetekster. Enten skrive en artikkel om dette eller lenke til UUTilsynets guider.
 
-**3.3.3 Forslag ved feil (Nivå AA)**
+**3.3.3 Forslag ved feil (Nivå AA)**\
 Naturlig del av mønster for feilmeldinger i skjema eller henvisning til UUTilsynets informasjon om dette.
 
 
