@@ -32,7 +32,7 @@ TBD
 **1.4.5 Bilder av tekst**
 TBD
 
-1.4.10 Dynamisk tilpasning (Reflow)
+**1.4.10 Dynamisk tilpasning (Reflow)**
 TBD
 
 **1.4.11 Kontrast for ikke-tekstlig innhold**
@@ -44,7 +44,8 @@ TBD
 **1.4.13 Pekerfølsomt innhold eller innhold ved tastaturfokus**
 TBD
 
-**2.1.1 Tastatur (Nivå A) og 2.1.2 Ingen tastaturfelle (Nivå A)**
+**2.1.1 Tastatur (Nivå A)
+2.1.2 Ingen tastaturfelle (Nivå A)**
 All funksjonalitet bygget på komponenter er mulig å nå ved hjelp av tastatur. På komponenter som ikke er basert på native HTML legger vi til rette for å følge spesifisering gjort av W3C for tastaturnavigasjon. [W3C Patterns](https://www.w3.org/WAI/ARIA/apg/patterns/)
 
 **2.1.4 Hurtigtaster som består av ett tegn**
