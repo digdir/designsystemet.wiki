@@ -44,7 +44,7 @@ TBD
 **1.4.13 Pekerfølsomt innhold eller innhold ved tastaturfokus**
 TBD
 
-**2.1.1 Tastatur (Nivå A)
+**2.1.1 Tastatur (Nivå A)\
 2.1.2 Ingen tastaturfelle (Nivå A)**
 All funksjonalitet bygget på komponenter er mulig å nå ved hjelp av tastatur. På komponenter som ikke er basert på native HTML legger vi til rette for å følge spesifisering gjort av W3C for tastaturnavigasjon. [W3C Patterns](https://www.w3.org/WAI/ARIA/apg/patterns/)
 
