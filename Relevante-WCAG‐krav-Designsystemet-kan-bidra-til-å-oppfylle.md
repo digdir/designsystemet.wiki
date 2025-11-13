@@ -14,52 +14,52 @@ Alle våre komponenter bruker semantisk HTML for å presentere informasjon. Dett
 **1.3.2 Meningsfylt rekkefølge (Nivå A)**\
 TBD
 
-**1.3.3 Sensoriske egenskaper**\
+**1.3.3 Sensoriske egenskaper (Nivå A)**\
 TBD
 
-**1.3.4 Visningsretning**\
+**1.3.4 Visningsretning (Nivå AA)**\
 TBD
 
 **1.3.5 Identifiser formål med inndata (Nivå AA)**\
 Ikke løst gjennom komponentene våre i seg selv, men vi vil opplyse om dette i retningslinjene for relevante komponenter.
 
-**1.4.1 Bruk av farge**\
+**1.4.1 Bruk av farge (Nivå A)**\
 TBD
 
 **1.4.3 Kontrast (minimum, Nivå AA) og 1.4.11 Kontrast for ikke tekstlig innhold (Nivå AA)**\
 Vi har god nok kontrast mellom bakgrunn og tekst (og andre relevante elementer) i vår standard løsning. Vi er også i ferd med å lage et system som skal ivareta kontrastkrav når man legger inn egne farger.
 
-**1.4.4 Endring av tekststørrelse**\
+**1.4.4 Endring av tekststørrelse (Nivå AA)**\
 TBD
 
-**1.4.5 Bilder av tekst**\
+**1.4.5 Bilder av tekst (Nivå AA)**\
 TBD
 
-**1.4.10 Dynamisk tilpasning (Reflow)**\
+**1.4.10 Dynamisk tilpasning (Reflow) (Nivå AA)**\
 TBD
 
-**1.4.11 Kontrast for ikke-tekstlig innhold**\
+**1.4.11 Kontrast for ikke-tekstlig innhold (Nivå AA)**\
 TBD
 
-**1.4.12 Tekstavstand**\
+**1.4.12 Tekstavstand (Nivå AA)**\
 TBD
 
-**1.4.13 Pekerfølsomt innhold eller innhold ved tastaturfokus**\
+**1.4.13 Pekerfølsomt innhold eller innhold ved tastaturfokus (Nivå AA)**\
 TBD
 
 **2.1.1 Tastatur (Nivå A) + 2.1.2 Ingen tastaturfelle (Nivå A)**\
 All funksjonalitet bygget på komponenter er mulig å nå ved hjelp av tastatur. På komponenter som ikke er basert på native HTML legger vi til rette for å følge spesifisering gjort av W3C for tastaturnavigasjon. [W3C Patterns](https://www.w3.org/WAI/ARIA/apg/patterns/)
 
-**2.1.4 Hurtigtaster som består av ett tegn**\
+**2.1.4 Hurtigtaster som består av ett tegn (Nivå A)**\
 TBD
 
-**2.2.1 Justerbar hastighet**\
+**2.2.1 Justerbar hastighet (Nivå A)**\
 TBD
 
 **2.4.1 Hoppe over blokker (Nivå A)**\
 Vi har laget en egen komponent som vil bruke fokusvisningen vår slik at knappen blir tydelig også visuelt. 
 
-**2.4.2 Sidetitler**\
+**2.4.2 Sidetitler (Nivå A)**\
 TBD
 
 **2.4.3 Fokusrekkefølge (Nivå A)**\
@@ -68,7 +68,7 @@ Rekkefølgen inne i våre komponenter tester vi for å sikre at rekkefølgen bli
 **2.4.4 Formål med lenke (i kontekst, Nivå A)**\
 Det vil være fornuftig for oss å legge inn info om dette i retningslinjene til lenke komponenten.
 
-**2.4.5 Flere måter å navigere på**\
+**2.4.5 Flere måter å navigere på (Nivå AA)**\
 TBD
 
 **2.4.6 Overskrifter og ledetekster (Nivå AA)**\
@@ -77,34 +77,34 @@ Siden vi skal tilby mange skjemakomponenter bør vi nok vurdere å lenke til ret
 **2.4.7 Synlig fokus (Nivå AA)**\
 Vi har samarbeidet med Brreg om å lage en fokusvisning som skal ha god synlighet uavhengig av bakgrunn. Den består også [2.4.13:Focus Appearance (Level AAA) ](https://www.w3.org/WAI/WCAG22/Understanding/focus-appearance.html) Som kan komme i WCAG 2.2.
 
-**2.5.1 Pekerbevegelser**\
+**2.5.1 Pekerbevegelser (Nivå A)**\
 TBD
 
-**2.5.2 Pekeravbrytelse**\
+**2.5.2 Pekeravbrytelse (Nivå A)**\
 TBD
 
-**2.5.3 Ledetekst i navn**\
+**2.5.3 Ledetekst i navn (Nivå A)**\
 TBD
 
-**2.5.4 Bevegelsesaktivering**\
+**2.5.4 Bevegelsesaktivering (Nivå A)**\
 TBD
 
-**3.1.1 Språk på siden**\
+**3.1.1 Språk på siden (Nivå A)**\
 TBD
 
-**3.1.2 Språk på deler av innhold**\
+**3.1.2 Språk på deler av innhold (Nivå AA)**\
 TBD
 
-**3.2.1 Fokus**\
+**3.2.1 Fokus (Nivå A)**\
 TBD
 
-**3.2.2 Inndata**\
+**3.2.2 Inndata (Nivå A)**\
 TBD
 
-**3.2.3 Konsekvent navigering**\
+**3.2.3 Konsekvent navigering (Nivå AA)**\
 TBD
 
-**3.2.4 Konsekvent identifikasjon**\
+**3.2.4 Konsekvent identifikasjon (Nivå A)**\
 TBD
 
 **3.3.1 Identifikasjon av feil (Nivå A)**\
@@ -116,16 +116,16 @@ Ledetekster er en del av våre skjemakomponenter og vises direkte over feltet.
 **3.3.3 Forslag ved feil (Nivå AA)**\
 Naturlig del av mønster for feilmeldinger i skjema eller henvisning til UUTilsynets informasjon om dette.
 
-**3.3.4 Forhindring av feil (juridiske feil, økonomiske feil, datafeil)**\
+**3.3.4 Forhindring av feil (juridiske feil, økonomiske feil, datafeil) (Nivå AA)**\
 TBD
 
-**4.1.1 Parsing (oppdeling)**\
+**4.1.1 Parsing (oppdeling) (Nivå A)**\
 TBD
 
 **4.1.2 Navn, rolle, verdi (Nivå A)**\
 Alle våre komponenter har navn og rolle bestemt i koden. Der det er mulig bruker vi standard HTML, ellers bruker vi aria for å beskrive komponentene i henhold til dokumentasjonen.
 
-**4.1.3 Statusbeskjeder**\
+**4.1.3 Statusbeskjede (Nivå AA)r**\
 TBD
 
 ## animasjon // Vurder å flytt denne opp som et krav hvor designsystemet hjelper
