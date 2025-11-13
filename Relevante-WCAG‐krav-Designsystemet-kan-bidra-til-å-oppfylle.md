@@ -3,10 +3,19 @@ Mange av kravene som gjentas som brudd i tilgjengelighetserklæringene, er brudd
 
 -----
 
-## Krav som Designsystemet bidrar til å løse 
+## Krav som Designsystemet bidrar til å løse
 
 **1.1.1 Ikke-tekstlig innhold (Nivå A)**\
 Alle ikoner og bilder som er en del av våre komponenter inneholder alternative tekster. For visuelle elementer som er implementert utenfor våre komponenter må alternativ tekst løses på andre måter.
+
+**1.2.1 Bare lyd og bare video (forhåndsinnspilt) (Nivå A)**\
+Ikke berørt
+
+**1.2.2 Teksting (forhåndsinnspilt) (Nivå A)**\
+Ikke berørt
+
+**1.2.5 Synstolking (forhåndsinnspilt) (Nivå AA)**\
+Ikke berørt
 
 **1.3.1 Informasjon og relasjoner (Nivå A)**\
 Alle våre komponenter bruker semantisk HTML for å presentere informasjon. Dette er den beste måten å gjøre innhold tilgjengelig for hjelpemidler på. Om vi må bygge komponenter utenfor dette, vil vi bruke aria i henhold til dokumentasjonen.
@@ -25,6 +34,9 @@ Ikke løst gjennom komponentene våre i seg selv, men vi vil opplyse om dette i 
 
 **1.4.1 Bruk av farge**\
 TBD
+
+**1.4.2 Styring av lyd (Nivå A)**\
+Ikke berørt
 
 **1.4.3 Kontrast (minimum, Nivå AA) og 1.4.11 Kontrast for ikke tekstlig innhold (Nivå AA)**\
 Vi har god nok kontrast mellom bakgrunn og tekst (og andre relevante elementer) i vår standard løsning. Vi er også i ferd med å lage et system som skal ivareta kontrastkrav når man legger inn egne farger.
@@ -55,6 +67,12 @@ TBD
 
 **2.2.1 Justerbar hastighet**\
 TBD
+
+**2.2.2 Pause, stopp, skjul (Nivå A)**\
+Ikke berørt
+
+**2.3.1 Terskelverdi på maksimalt tre glimt (Nivå A)**\
+Ikke berørt
 
 **2.4.1 Hoppe over blokker (Nivå A)**\
 Vi har laget en egen komponent som vil bruke fokusvisningen vår slik at knappen blir tydelig også visuelt. 
