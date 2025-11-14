@@ -1,15 +1,15 @@
-Designsystemets komponenter bidrar til å løse xx av totalt 48 krav.
-Mange av kravene som går igjen som brudd i tilgjengelighetserklæringene vil Designsystemet redusere. Enten gjennom komponentene eller gjennom retningslinjer og verktøy. Det er fortsatt mye man må sette opp selv. Har man ikke fokus på UU vil ikke produktet bli tilgjengelig selv om komponentene er det. Men Designsystemet gjør jobben mye enklere.
+Designsystemets komponenter bidrar til å oppfylle xx av de 48 kravene som er inkludert i forskriften.
+Mange av kravene som går igjen som brudd i tilgjengelighetserklæringene vil Designsystemet oppfylle helt eller delvis. Enten gjennom komponentene eller gjennom retningslinjer og verktøy. Det er fortsatt mye man må sette opp selv. Har man ikke fokus på UU vil ikke produktet bli tilgjengelig, selv om komponentene er det. Men Designsystemet gjør jobben mye enklere og raskere.
 
 -----
 
-## Krav som Designsystemet bidrar til å løse
+## Krav Designsystemet bidrar til å oppfylle
 
 **1.1.1 Ikke-tekstlig innhold (Nivå A)**\
 Alle ikoner og bilder som er en del av våre komponenter inneholder alternative tekster. For visuelle elementer som er implementert utenfor våre komponenter må alternativ tekst løses på andre måter.
 
 **1.3.1 Informasjon og relasjoner (Nivå A)**\
-Alle våre komponenter bruker semantisk HTML for å presentere informasjon. Dette er den beste måten å gjøre innhold tilgjengelig for hjelpemidler på. Om vi må bygge komponenter utenfor dette, vil vi bruke aria i henhold til dokumentasjonen.
+Alle våre komponenter bruker semantisk HTML for å presentere informasjon. Dette er den beste måten å gjøre innhold tilgjengelig for hjelpemidler på. Om vi må bygge komponenter utenfor dette, vil vi bruke Aria i henhold til dokumentasjonen.
 
 **1.3.2 Meningsfylt rekkefølge (Nivå A)**\
 TBD
@@ -124,9 +124,9 @@ Kravet er foreslått tatt ut av WCAG 2.2. [Les mer om det på UUtilsynet](https:
 TBD
 
 **4.1.2 Navn, rolle, verdi (Nivå A)**\
-Alle våre komponenter har navn og rolle bestemt i koden. Der det er mulig bruker vi standard HTML, ellers bruker vi aria for å beskrive komponentene i henhold til dokumentasjonen.
+Alle våre komponenter har navn og rolle bestemt i koden. Der det er mulig bruker vi standard HTML, ellers bruker vi Aria for å beskrive komponentene i henhold til dokumentasjonen.
 
-**4.1.3 Statusbeskjede (Nivå AA)r**\
+**4.1.3 Statusbeskjeder (Nivå AA)**\
 TBD
 
 ## animasjon // Vurder å flytt denne opp som et krav hvor designsystemet hjelper
@@ -135,7 +135,7 @@ Vi har lite animasjon, men vi har noe. For eksempel våre loadere er animert og 
 
 -----
 
-## Krav som Designsystemet ikke berører 
+## Krav Designsystemet ikke berører 
 
 - 1.2.1 Bare lyd og bare video (forhåndsinnspilt) (Nivå A)
 - 1.2.2 Teksting (forhåndsinnspilt) (Nivå A)
