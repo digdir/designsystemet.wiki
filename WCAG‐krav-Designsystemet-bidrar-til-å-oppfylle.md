@@ -3,7 +3,7 @@ Mange av kravene som går igjen som brudd i tilgjengelighetserklæringene vil De
 
 -----
 
-## Krav Designsystemet bidrar til å oppfylle
+## Krav Designsystemet oppfyller helt eller delvis
 
 **1.1.1 Ikke-tekstlig innhold (Nivå A)**\
 Alle ikoner og bilder som er en del av våre komponenter inneholder alternative tekster. For visuelle elementer som er implementert utenfor våre komponenter må alternativ tekst løses på andre måter.
