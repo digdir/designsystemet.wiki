@@ -1,7 +1,6 @@
 Designsystemets komponenter bidrar til å løse xx av totalt 48 krav.
 Mange av kravene som går igjen som brudd i tilgjengelighetserklæringene, er brudd som et designsystem vil redusere, enten gjennom komponentene eller gjennom retningslinjer og verktøy. Når man tar i bruk designsystemet er det mye som må må sette opp selv, og har man ikke fokus på UU vil man fortsatt ikke gjøre produktet tilgjengelig selv om komponentene er det.
 
-<a href="https://www.markdownguide.org" target="_blank">Learn Markdown!</a>
 -----
 
 ## Krav som Designsystemet bidrar til å løse
@@ -121,7 +120,7 @@ Naturlig del av mønster for feilmeldinger i skjema eller henvisning til UUTilsy
 TBD
 
 **4.1.1 Parsing (oppdeling) (Nivå A)**\
-Kravet er [foreslått tatt ut av WCAG 2.2](https://www.uutilsynet.no/fremtidig-regelverk/status-nyere-versjoner-av-wcag/1868#:~:text=Suksesskriterium%204.1.1%20Parsing%20(oppdeling)%20er%20ikke%20med%20i%20WCAG%202.2).
+Kravet er foreslått tatt ut av WCAG 2.2. [Les mer om det på UUtilsynet](https://www.uutilsynet.no/fremtidig-regelverk/status-nyere-versjoner-av-wcag/1868#:~:text=Suksesskriterium%204.1.1%20Parsing%20(oppdeling)%20er%20ikke%20med%20i%20WCAG%202.2).
 
 **4.1.2 Navn, rolle, verdi (Nivå A)**\
 Alle våre komponenter har navn og rolle bestemt i koden. Der det er mulig bruker vi standard HTML, ellers bruker vi aria for å beskrive komponentene i henhold til dokumentasjonen.
