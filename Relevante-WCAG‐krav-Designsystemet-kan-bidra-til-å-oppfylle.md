@@ -120,7 +120,7 @@ Naturlig del av mønster for feilmeldinger i skjema eller henvisning til UUTilsy
 TBD
 
 **4.1.1 Parsing (oppdeling) (Nivå A)**\
-TBD
+Kravet er [foreslått tatt ut av WCAG 2.2](https://www.uutilsynet.no/fremtidig-regelverk/status-nyere-versjoner-av-wcag/1868#:~:text=Suksesskriterium%204.1.1%20Parsing%20(oppdeling)%20er%20ikke%20med%20i%20WCAG%202.2).
 
 **4.1.2 Navn, rolle, verdi (Nivå A)**\
 Alle våre komponenter har navn og rolle bestemt i koden. Der det er mulig bruker vi standard HTML, ellers bruker vi aria for å beskrive komponentene i henhold til dokumentasjonen.
