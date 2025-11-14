@@ -1,6 +1,6 @@
 Designsystemets komponenter bidrar til å løse xx av totalt 48 krav.
-Mange av kravene som går igjen som brudd i tilgjengelighetserklæringene, er brudd som et designsystem vil redusere, enten gjennom komponentene eller gjennom retningslinjer og verktøy. Når man tar i bruk designsystemet er det mye som må må sette opp selv, og har man ikke fokus på UU vil man fortsatt ikke gjøre produktet tilgjengelig selv om komponentene er det.
-
+Mange av kravene som går igjen som brudd i tilgjengelighetserklæringene, er brudd som et designsystem vil redusere, enten gjennom komponentene eller gjennom retningslinjer og verktøy. Når man tar i bruk designsystemet er det mye som må må sette opp selv, og har man ikke fokus på UU vil man fortsatt ikke gjøre produktet tilgjengelig selv om komponentene er det.\
+<a href="https://www.markdownguide.org" target="_blank">Learn Markdown!</a>
 -----
 
 ## Krav som Designsystemet bidrar til å løse
