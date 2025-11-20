@@ -14,7 +14,6 @@ Svar: Ja, det er hensikten for å tydeliggjøre at det er to ulike feil og to ti
 
 ## Figma
 
-***
 **(02.10.25) Spørsmål: Er det rett at Storybook har en Label komponent, men ikke Figma filen? Vil gjerne bruke Label i Figma der den er bruk i Storybooks, men er usikker på om det er en grunn til at det er satt opp slik?**
 
 Svar: 
