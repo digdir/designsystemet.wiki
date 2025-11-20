@@ -33,3 +33,6 @@ Det står info om stylingen til label, description og legend på siden med typog
 **(17.07.25) Spørsmål: Hva er forskjellen på main- og supportfarger i temabyggeren? Såvidt jeg kan se behandles disse likt når det genereres CSS fra dem?**
 
 Svar: Det stemmer, de behandles likt. De er "kategorisert" til kun 4 farger per kategori pga. begrensning i funksjonaliteter i Figma og deres prising. Det gjør at du kan ha flere farger uten å måtte være på Figmas "Enterprise plan".
+
+Edit 20.11.25: Figma har nå utvidet dette, så vi skal vurdere hvordan vi gjør dette fremover. 
+_Figma: "We have increased the number of modes to 10 for those on the Professional plan and 20 for those on Figma Organization."_
