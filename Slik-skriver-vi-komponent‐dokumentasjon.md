@@ -51,3 +51,35 @@ Eventuelt "Gjør dette" og "Ikke gjør dette"-eksempler, men pass på at det ikk
 
 ## H2 CSS Variabler
 
+---
+
+## Ny struktur på designsystemet.no Nov. 2025
+
+### Oversikt
+```md
+<Story />
+Bruk … når/Unngå … når
+
+## Eksempel
+...tekst og story...
+
+## Retningslinjer
+...tekst...
+
+## Tekst
+...tekst...
+```
+
+### Kode
+```md
+<Story />
+Propstabell
+
+## Bruk
+...evt tekst...
+
+## Eksempel
+
+## HTML
+## CSS og data-atributt
+```
