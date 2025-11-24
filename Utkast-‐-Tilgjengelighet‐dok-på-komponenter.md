@@ -28,13 +28,6 @@ Annonseringer: (f.eks. «Skjermleser skal annonsere statusendringer som åpen/lu
 WCAG-referanse: 4.1.2 Navn, rolle, verdi
 
 
-## 5. Farge og kontrast
-
-Minimum kontrastforhold: WCAG 2.1 AA (4,5:1 for tekst)
-Tilgjengelige fargetokens: (list CSS-variabler eller tokens)
-WCAG-referanse: 1.4.3 Kontrast (minimum)
-
-
 ## 6. Tilstand og fokusstyring
 
 Tilstander: (f.eks. aria-selected, aria-disabled)
@@ -55,7 +48,7 @@ WCAG-referanser:
 1.4.10 Omflytting
 
 
-## 8. Mobil inndata
+## 8. Mobile enheter
 
 Spesifiser type virtuelt tastatur for skjemafelt:
 
