@@ -21,25 +21,24 @@ Ikkje relevant.
 - Designsystemet bruker riktig semantisk HTML i alle komponenter
 - Skjema- og interaksjonskomponenter er bygget med korrekte relasjoner
 - Designsystemet gir veiledning og retningslinjer for riktig bruk av ulike komponenter
- 
 
 **1.3.2 Meningsfylt rekkefølge (Nivå A)**\
-TBD
+Designsystemet sikrer meningsfull rekkefølge i komponenter som har en innebygd struktur (f.eks `Pagination` og `ToggleGroup`), men du må selv sørge for at den overordnede rekkefølgen i grensesnittet ditt også er logisk og forståelig når du setter sammen komponentene.
 
 **1.3.3 Sensoriske egenskaper (Nivå A)**\
-TBD
+Ivaretatt på Designsystemets komponentar isolert sett. Konsument må sjølv passe på at kravet blir oppfyllt i sin heilheit.
 
 **1.3.4 Visningsretning (Nivå AA)**\
-TBD
+Ikkje relevant. Konsument må sjølv passe på at kravet blir oppfyllt i sin heilheit.
 
 **1.3.5 Identifiser formål med inndata (Nivå AA)**\
 Ikke løst gjennom komponentene våre i seg selv, men vi vil opplyse om dette i retningslinjene for relevante komponenter.
 
 **1.4.1 Bruk av farge (Nivå A)**\
-TBD
+Ivaretatt på Designsystemets komponentar isolert sett. Konsument må sjølv passe på at kravet blir oppfyllt i sin heilheit.
 
 **1.4.3 Kontrast (minimum, Nivå AA) og 1.4.11 Kontrast for ikke tekstlig innhold (Nivå AA)**\
-Vi har god nok kontrast mellom bakgrunn og tekst (og andre relevante elementer) i vår standard løsning. Vi er også i ferd med å lage et system som skal ivareta kontrastkrav når man legger inn egne farger.
+Ivaretatt på Designsystemets komponentar isolert sett. Konsument må sjølv passe på at kravet blir oppfyllt i sin heilheit.
 
 **1.4.4 Endring av tekststørrelse (Nivå AA)**\
 TBD
