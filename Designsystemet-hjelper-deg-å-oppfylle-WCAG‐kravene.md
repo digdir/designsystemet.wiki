@@ -2,13 +2,26 @@ Designsystemet bidrar til å oppfylle xx av de 48 kravene som er inkludert i for
 
 -----
 
-## Krav Designsystemet oppfyller helt eller delvis
+## Krav Designsystemet bidrar til å oppfylle helt eller delvis
 
-**1.1.1 Ikke-tekstlig innhold (Nivå A)**\
-Alle ikoner og bilder som er en del av våre komponenter inneholder alternative tekster. For visuelle elementer som er implementert utenfor våre komponenter må alternativ tekst løses på andre måter.
+**1.1.1 Ikke-tekstlig innhold (Nivå A)**
+- Designsystemet kjem til å tilby ein artikkel på korleis du skriv gode `alt`-tekstar.
+- Kodeeksempel som fell innafor dette kravet ved bruk av ikon, viser korrekt kode ved bruk av `aria-hidden` og `aria-label`.
 
-**1.3.1 Informasjon og relasjoner (Nivå A)**\
-Alle våre komponenter bruker semantisk HTML for å presentere informasjon. Dette er den beste måten å gjøre innhold tilgjengelig for hjelpemidler på. Om vi må bygge komponenter utenfor dette, vil vi bruke Aria i henhold til dokumentasjonen.
+**1.2.1 Bare lyd og bare video (forhåndsinnspilt) (Nivå A)**\
+Ikkje relevant.
+
+**1.2.2 Teksting (forhåndsinnspilt) (Nivå A)**\
+Ikkje relevant.
+
+**1.2.5 Synstolking (forhåndsinnspilt) (Nivå AA)**\
+Ikkje relevant.
+
+**1.3.1 Informasjon og relasjoner (Nivå A)**
+- Designsystemet bruker riktig semantisk HTML i alle komponenter
+- Skjema- og interaksjonskomponenter er bygget med korrekte relasjoner
+- Designsystemet gir veiledning og retningslinjer for riktig bruk av ulike komponenter
+ 
 
 **1.3.2 Meningsfylt rekkefølge (Nivå A)**\
 TBD
@@ -136,9 +149,8 @@ Vi har lite animasjon, men vi har noe. For eksempel våre loadere er animert og 
 
 ## Krav Designsystemet ikke berører 
 
-- 1.2.1 Bare lyd og bare video (forhåndsinnspilt) (Nivå A)
-- 1.2.2 Teksting (forhåndsinnspilt) (Nivå A)
-- 1.2.5 Synstolking (forhåndsinnspilt) (Nivå AA)
+
+
 - 1.4.2 Styring av lyd (Nivå A)
 
 - 2.2.2 Pause, stopp, skjul (Nivå A)
