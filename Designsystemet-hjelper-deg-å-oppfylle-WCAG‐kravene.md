@@ -36,6 +36,7 @@ Ikke løst gjennom komponentene våre i seg selv, men vi vil opplyse om dette i 
 
 **1.4.1 Bruk av farge (Nivå A)**\
 Ivaretatt på Designsystemets komponentar isolert sett. Konsument må sjølv passe på at kravet blir oppfyllt i sin heilheit.
+Me tilbyr eit fargesystem som har ein fargeskala med kontrastgodkjente fargar, så lenge konsument bruker desse korrekt.
 
 **1.4.3 Kontrast (minimum, Nivå AA) og 1.4.11 Kontrast for ikke tekstlig innhold (Nivå AA)**\
 Ivaretatt på Designsystemets komponentar isolert sett. Konsument må sjølv passe på at kravet blir oppfyllt i sin heilheit.
