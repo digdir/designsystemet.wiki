@@ -83,3 +83,10 @@ Propstabell
 ## HTML
 ## CSS og data-atributt
 ```
+
+### Tilgjengelighet
+```md
+<Story />
+TBD
+## TBD
+TBD
