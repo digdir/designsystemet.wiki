@@ -38,7 +38,7 @@ Ikke løst gjennom komponentene våre i seg selv, men vi vil opplyse om dette i 
 Ivaretatt på Designsystemets komponentar isolert sett. Konsument må sjølv passe på at kravet blir oppfyllt i sin heilheit.
 Me tilbyr eit fargesystem som har ein fargeskala med kontrastgodkjente fargar, så lenge konsument bruker desse korrekt.
 
-**1.4.3 Kontrast (minimum, Nivå AA)
+**1.4.3 Kontrast (minimum, Nivå AA)**\
 Ved riktig bruk vil fargesystemet vårt hjelpe deg å oppfylle kontrastkravene.
 
 **1.4.4 Endring av tekststørrelse (Nivå AA)**\
