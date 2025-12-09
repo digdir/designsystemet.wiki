@@ -1,4 +1,4 @@
-Designsystemet bidrar til å oppfylle xx av de 48 kravene som er inkludert i forskriften. Mange av kravene som går igjen som brudd i tilgjengelighetserklæringene vil Designsystemet oppfylle helt eller delvis. Enten gjennom komponentene eller gjennom retningslinjer og verktøy. Det er fortsatt mye man må sette opp selv. Har man ikke fokus på UU vil ikke produktet bli tilgjengelig, selv om komponentene er det. Men Designsystemet gjør jobben mye enklere og raskere.
+Designsystemet hjelper deg å oppfylle ca 23 av de 48 kravene som er inkludert i forskriften. Det er fortsatt mye man må sjekke selv. Har man ikke fokus på UU vil ikke produktet bli tilgjengelig, selv om komponentene er det. Men Designsystemet gjør jobben mye enklere og raskere.
 
 -----
 
