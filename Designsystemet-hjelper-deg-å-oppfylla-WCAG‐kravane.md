@@ -144,6 +144,6 @@ Alle komponentane våre oppfyller kravet.
 **4.1.3 Statusbeskjeder (Nivå AA)**\
 Komponenten `Textfield.Counter` oppfyller kravet.
 
-**Work in progress - kommer på nyåret**
-- hvordan hjelper mønstrene våre å oppfylle WCAG-kravane
-- hvilke av AAA-kravane hjelper Designsystemet deg å oppfylle\
+**Work in progress - kjem på nyåret**
+- korleis hjelper mønstera våre å oppfylla *WCAG-kravane
+- kva for nokre av *AAA-kravane hjelper Designsystemet deg å oppfylla\
