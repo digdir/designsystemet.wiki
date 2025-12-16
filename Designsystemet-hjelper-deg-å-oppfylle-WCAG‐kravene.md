@@ -1,4 +1,4 @@
-Designsystemet hjelper deg å oppfylle ca 23 av de 48 kravene som er inkludert i forskriften. Det er fortsatt mye man må sjekke selv. Har man ikke fokus på UU vil ikke produktet bli tilgjengelig, selv om komponentene er det. Men Designsystemet gjør jobben mye enklere og raskere.
+Designsystemet hjelper deg å oppfylle ca 23 av de 48 kravene som er inkludert i forskriften. De øvrige 25 kravene berører ikke Designsystemet. Det er fortsatt mye man må sjekke selv. Har man ikke fokus på UU vil ikke produktet bli tilgjengelig, selv om komponentene er det. Men Designsystemet gjør jobben mye enklere og raskere.
 
 -----
 
