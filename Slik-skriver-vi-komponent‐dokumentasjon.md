@@ -21,7 +21,7 @@ Ingressen skal si noe kort om hva komponenten er og hva den skal brukes til. Den
 
 ```md
 
-< Komponenten >
+< Komponentvisning >
 
 Bruk < Komponenten > når: 
 - Punkt 1
@@ -65,25 +65,38 @@ Nødvendige avsnitt om hva du bør tenke på når det gjelder tekst, språk og f
 Propstabell
 
 ## Bruk
-...evt tekst...
+Hva bør du kjenne til når du bruker denne komponenten i kode. 
+< Kodeeksempel >
 
 ## Eksempel
 
-## HTML
-## CSS og data-atributt
-```
+### Eksempel 1
+Informasjon om dette eksempelet. Hva bør du vite om koden. 
+`[Eksempel]`
 
+### Eksempel 2
+Informasjon om dette eksempelet. Hva bør du vite om koden. 
+`[Eksempel]`
 
- ### H3 Kontrollert
+### H3 Kontrollert
  Relevant for alle komponenter som kan kontrolleres. 
 `[Eksempel]`
 
+## HTML
+Ved bruk av komponenten i HTML må du passe på dette...
 
-## H2 CSS Variabler
+## CSS variabler og data-attributter
+
+```
 
 ----
 
 **TILGJENGELIGHET**
+
+```md
 Se egen guide: https://github.com/digdir/designsystemet/wiki/Utkast-%E2%80%90-Tilgjengelighet%E2%80%90dok-p%C3%A5-komponenter
+
+
+```
 
 ---
