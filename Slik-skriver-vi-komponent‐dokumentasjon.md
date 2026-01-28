@@ -9,12 +9,17 @@
 
 ## Struktur på komponent-dokumentasjonen
 
+
+```md
 # H1 Navn på komponenten (Engelsk)
 Ingressen skal si noe kort om hva komponenten er og hva den skal brukes til. Den skal fungere for innhold i tre faner. Ingressen må være kort slik at komponenten vises uten at du trenger scrolle. 
+```
 
 ---
 
 **OVERSIKT**
+
+```md
 
 < Komponenten >
 
@@ -47,6 +52,9 @@ Generelt avsnitt om hva som er viktig å tenke på ved bruk av denne komponenten
 
 ## H2 Tekst  
 Nødvendige avsnitt om hva du bør tenke på når det gjelder tekst, språk og formulering for komponenten. 
+
+```
+
 
 -----
 
