@@ -5,7 +5,7 @@
 - HTML-elementer skal alltid skrives inni krokodilletegn i kode-formatering, f.eks `<a>`.
 - Språk: Komponentnavn og attributter skal skrives på engelsk. Øvrige beskrivelser og retningslinjer skrives på norsk. 
 - 25% av komponentdokumentasjonen skal være på nynorsk.  
-- Omtale av brukere: Vi omtaler alltid brukerne i flertall (for eksempel brukere, de). Da unngår vi bruk av hen/han/hun.
+- Omtale av brukere: Vi omtaler alltid brukerne i flertall (for eksempel brukere/brukerne, de). Da unngår vi bruk av hen/han/hun.
 
 ## Struktur på komponent-dokumentasjonen
 
