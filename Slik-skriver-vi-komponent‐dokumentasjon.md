@@ -3,8 +3,10 @@
 - Komponentnavn skal alltid ha kode-formatering, f.eks `Card`. (React-komponenter skal alltid ha stor bokstav.)
 - Attributter (props) skal alltid ha kode-formatering, f.eks `data-color`. (Liten forbokstav)
 - HTML-elementer skal alltid skrives inni krokodilletegn i kode-formatering, f.eks `<a>`.
-- Språk: Komponentnavn og attributter skal skrives på engelsk. Øvrige beskrivelser og retningslinjer skrives på norsk. 
-- 25% av komponentdokumentasjonen skal være på nynorsk.  
+- Språk: 
+   - Komponentdokumentsjonen skal finnes på både norske og engelske sider. 
+   - 25% av komponentdokumentasjonen på de norske sidene skal være på nynorsk.  
+   - På norske sider skal komponentnavn og attributter skrives på engelsk, mens øvrige beskrivelser og retningslinjer skrives på norsk. 
 - Omtale av brukere: Vi omtaler brukerne i flertall (for eksempel brukere, brukerne, de). Da unngår vi bruk av hen/han/hun.
 
 ## Struktur på komponent-dokumentasjonen
