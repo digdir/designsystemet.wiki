@@ -3,39 +3,44 @@
 - Komponentnavn skal alltid ha kode-formatering, f.eks `Card`. (React-komponenter skal alltid ha stor bokstav.)
 - Attributter (props) skal alltid ha kode-formatering, f.eks `data-color`. (Liten forbokstav)
 - HTML-elementer skal alltid skrives inni krokodilletegn i kode-formatering, f.eks `<a>`.
-- Språk: Komponentnavn og attributter skal skrives på engelsk. Øvrige beskrivelser og retningslinjer skrives på norsk. 25% av komponentdokumentasjonen skal være på nynorsk.  
+- Språk: Komponentnavn og attributter skal skrives på engelsk. Øvrige beskrivelser og retningslinjer skrives på norsk. 
+- 25% av komponentdokumentasjonen skal være på nynorsk.  
+- Omtale av brukere: Vi omtaler alltid brukerne i flertall (for eksempel brukere, de). Da unngår vi bruk av hen/han/hun.
 
 ## Struktur på komponent-dokumentasjonen
 
 # H1 Navn på komponenten (Engelsk)
-Ingress: En kort oppsummering av hva komponenten brukes til. Helst bare ett avsnitt, med de viktigste retningslinjene. Toppen av komponentbeskrivelsen må være kort slik at komponenten vises i det første skjermbildet. Legg resten av retningslinjene i avsnitt lenger ned. 
+Ingressen skal si noe kort om hva komponenten er og hva den skal brukes til. Den skal fungere for innhold i tre faner. Ingressen må være kort slik at komponenten vises uten at du trenger scrolle. 
 
-`< Komponenten med tilhørende props > `
+---
 
-## H2 Bruk
-Her beskriver utvikler hvordan du teknisk tar den i bruk
+**OVERSIKT**
 
-## H2 Kodeeksempler
+< Komponenten >
+
+Bruk < Komponenten > når: 
+- Punkt 1
+- Punkt 2
+
+Unngå < Komponenten > når: 
+- Punkt 1
+- Punkt 2
+
+## H2 Eksempel
 Oppsummering av de ulike eksemplene og variantene, hvis nødvendig.
 
- ### H3 Eksempel 1
+### H3 Eksempel 1
  Ett avsnitt om dette eksempelet og når det skal brukes.
 `[Eksempel]`
 
- ### H3 Kontrollert
- Relevant for alle komponenter som kan kontrolleres. 
+### H3 Eksempel 2
+ Ett avsnitt om dette eksempelet og når det skal brukes.
 `[Eksempel]`
 
 ## H2 Retningslinjer 
-Generelt avsnitt, hva komponenten er egnet til og ikke,  eventuelt med "Gjør dette" og "Ikke gjør dette"-eksempler, men pass på at det ikke blir gjentakelser fra variant-eksemplene.
+Generelt avsnitt om hva som er viktig å tenke på ved bruk av denne komponenten.
 
-**Passer til:**
-- Første punkt
-- Andre punkt
-
-**Passer ikke til:**
-- Første punkt
-- Andre punkt
+"Gjør dette" og "Ikke gjør dette"-eksempler der det er relevant, men pass på at det ikke blir gjentakelser fra eksemplene over.
 
 ## H3 Eventuelle underoverskrifter for retningslinjer 
 ...
@@ -43,34 +48,10 @@ Generelt avsnitt, hva komponenten er egnet til og ikke,  eventuelt med "Gjør de
 ## H2 Tekst  
 Nødvendige avsnitt om hva du bør tenke på når det gjelder tekst, språk og formulering for komponenten. 
 
-## H2 Tilgjengelighet
-Nødvendige avsnitt om hva du bør tenke på når det gjelder tilgjengelighet/universell utforming. Nevn spesielt det som ikke kommer integrert i komponenten. Her kan vi også skrive om feller du må unngå å gå i.
-Eventuelt "Gjør dette" og "Ikke gjør dette"-eksempler, men pass på at det ikke blir gjentakelser fra tidligere.
+-----
 
-## H2 Kjente mangler (hvis tilfelle)
+**KODE** 
 
-## H2 CSS Variabler
-
----
-
-## Ny struktur på designsystemet.no Nov. 2025
-
-### Oversikt
-```md
-<Story />
-Bruk … når/Unngå … når
-
-## Eksempel
-...tekst og story...
-
-## Retningslinjer
-...tekst...
-
-## Tekst
-...tekst...
-```
-
-### Kode
 ```md
 <Story />
 Propstabell
@@ -84,10 +65,17 @@ Propstabell
 ## CSS og data-atributt
 ```
 
-### Tilgjengelighet
-```md
-<Story />
-TBD
 
-## TBD
-TBD
+ ### H3 Kontrollert
+ Relevant for alle komponenter som kan kontrolleres. 
+`[Eksempel]`
+
+
+## H2 CSS Variabler
+
+----
+
+**TILGJENGELIGHET**
+Se egen guide: https://github.com/digdir/designsystemet/wiki/Utkast-%E2%80%90-Tilgjengelighet%E2%80%90dok-p%C3%A5-komponenter
+
+---
