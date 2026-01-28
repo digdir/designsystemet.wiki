@@ -19,7 +19,7 @@ Ingressen skal si noe kort om hva komponenten er og hva den skal brukes til. Den
 
 ---
 
-**OVERSIKT**
+**FANE: OVERSIKT**
 
 ```md
 
@@ -60,7 +60,7 @@ Nødvendige avsnitt om hva du bør tenke på når det gjelder tekst, språk og f
 
 -----
 
-**KODE** 
+**FANE: KODE** 
 
 ```md
 <Story />
@@ -93,7 +93,7 @@ Ved bruk av komponenten i HTML må du passe på dette...
 
 ----
 
-**TILGJENGELIGHET**
+**FANE: TILGJENGELIGHET**
 
 ```md
 [Se egen guide](https://github.com/digdir/designsystemet/wiki/Utkast-%E2%80%90-Tilgjengelighet%E2%80%90dok-p%C3%A5-komponenter)
