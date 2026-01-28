@@ -96,7 +96,9 @@ Ved bruk av komponenten i HTML må du passe på dette...
 **FANE: TILGJENGELIGHET**
 
 ```md
-[Se egen guide](https://github.com/digdir/designsystemet/wiki/Utkast-%E2%80%90-Tilgjengelighet%E2%80%90dok-p%C3%A5-komponenter) (under arbeid)
+[Se egen guide](https://github.com/digdir/designsystemet/wiki/Utkast-%E2%80%90-Tilgjengelighet%E2%80%90dok-p%C3%A5-komponenter) 
+
+(under arbeid)
 
 
 ```
