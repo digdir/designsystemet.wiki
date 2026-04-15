@@ -21,7 +21,11 @@ we should document some of our coding conventions.
 - Use `Context` as name of internal, non-exposed Context
 - Use import of specific React typescript types, instead of depending on global `React.*`
 - Use `Component.List` when listing multiple items
+
+**CSS:**
 - Use `background` and not `background-color` in tokens to allow setting advanced values like `linear-gradient`
 - Use `&:not([hidden]) { display:  }` around `display` to support `hidden` attribute
 - Use `--dsc` prefix for component tokens/variables
 - Use CSS property name in component tokens its applied to (ie `--dsc-button-padding-block`)
+- Every time we set a `background` on an element, it must also have a *token* for `color`.
+- Every time the `background` is `transparent`, the `color` must have the value `currentColor`.
