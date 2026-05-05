@@ -1,7 +1,7 @@
 ## Generelle regler
 
-- Ikke bruk kodeformatering rundt komponentnavn, med mindre det er snakk om React-komponenter.
 - Komponentnavn skrives på engelsk med liten forbokstav, med mindre det er først i en setning. Eksempel: “bruk button når …”
+- Ikke bruk kodeformatering rundt komponentnavn, med mindre det er snakk om React-komponenter.
 - Attributter (props) skal alltid ha kode-formatering, f.eks `data-color`. (Liten forbokstav)
 - HTML-elementer skal alltid skrives inni krokodilletegn i kode-formatering, f.eks `<a>`.
 - Språk: 
