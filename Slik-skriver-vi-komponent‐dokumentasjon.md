@@ -64,7 +64,7 @@ Nødvendige avsnitt om hva du bør tenke på når det gjelder tekst, språk og f
 **FANE: KODE** 
 
 ```md
-<Story />
+<Story story="...." defaultOpen />
 
 ## Bruk
 Hva bør du kjenne til når du bruker denne komponenten i HTML. 
@@ -98,7 +98,8 @@ Propstabell
 
 ### Ekstra logikk for .....
  React-spesifikke eksempler... 
-`[Eksempel]`
+`<Story story="..." language="react"/>`
+
 
 ```
 
