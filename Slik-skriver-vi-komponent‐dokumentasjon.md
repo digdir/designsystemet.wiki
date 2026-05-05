@@ -1,6 +1,7 @@
 ## Generelle regler
 
-- Komponentnavn skal alltid ha kode-formatering, f.eks `Card`. (React-komponenter skal alltid ha stor bokstav.)
+- Ikke bruk kodeformatering rundt komponentnavn, med mindre det er snakk om React-komponenter.
+- Komponentnavn skrives på engelsk med liten forbokstav, med mindre det er først i en setning. Eksempel: “bruk button når …”
 - Attributter (props) skal alltid ha kode-formatering, f.eks `data-color`. (Liten forbokstav)
 - HTML-elementer skal alltid skrives inni krokodilletegn i kode-formatering, f.eks `<a>`.
 - Språk: 
@@ -64,11 +65,9 @@ Nødvendige avsnitt om hva du bør tenke på når det gjelder tekst, språk og f
 
 ```md
 <Story />
-Propstabell
 
 ## Bruk
-Hva bør du kjenne til når du bruker denne komponenten i kode. 
-< Kodeeksempel >
+Hva bør du kjenne til når du bruker denne komponenten i HTML. 
 
 ## Eksempel
 
@@ -80,16 +79,30 @@ Informasjon om dette eksempelet. Hva bør du vite om koden.
 Informasjon om dette eksempelet. Hva bør du vite om koden. 
 `[Eksempel]`
 
-### H3 Kontrollert
- Relevant for alle komponenter som kan kontrolleres. 
-`[Eksempel]`
-
-## HTML
-Ved bruk av komponenten i HTML må du passe på dette...
-
 ## CSS variabler og data-attributter
+Størrelser styres med [data-size](/no/fundamentals/code/sizes) og farger med [data-color](/no/fundamentals/code/colors). Komponenten vil arve nærmeste forelder med disse satt.
+
+
+### CSS-variabler
+Tabell...
+
+### Data-attributter
+Tabell...
 
 ```
+
+
+## React
+
+```md
+<Story />
+
+Propstabell
+
+### Ekstra logikk for .....
+ React-spesifikke eksempler... 
+`[Eksempel]`
+
 
 ----
 
