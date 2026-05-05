@@ -24,7 +24,7 @@ Ingressen skal si noe kort om hva komponenten er og hva den skal brukes til. Den
 
 ```md
 
-< Komponentvisning >
+<Story story="...." />
 
 Bruk < Komponenten > når: 
 - Punkt 1
