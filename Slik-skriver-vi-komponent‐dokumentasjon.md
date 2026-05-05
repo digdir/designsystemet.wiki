@@ -89,9 +89,6 @@ Tabell...
 ### Data-attributter
 Tabell...
 
-```
-
-
 ## React
 
 ```md
@@ -103,6 +100,7 @@ Propstabell
  React-spesifikke eksempler... 
 `[Eksempel]`
 
+```
 
 ----
 
