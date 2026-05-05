@@ -69,6 +69,15 @@ Nødvendige avsnitt om hva du bør tenke på når det gjelder tekst, språk og f
 ## Bruk
 Hva bør du kjenne til når du bruker denne komponenten i HTML. 
 
+## CSS variabler og data-attributter
+Størrelser styres med [data-size](/no/fundamentals/code/sizes) og farger med [data-color](/no/fundamentals/code/colors). Komponenten vil arve nærmeste forelder med disse satt.
+
+### CSS-variabler
+Tabell...
+
+### Data-attributter
+Tabell...
+
 ## Eksempel
 
 ### Eksempel 1
@@ -78,16 +87,6 @@ Informasjon om dette eksempelet. Hva bør du vite om koden.
 ### Eksempel 2
 Informasjon om dette eksempelet. Hva bør du vite om koden. 
 `[Eksempel]`
-
-## CSS variabler og data-attributter
-Størrelser styres med [data-size](/no/fundamentals/code/sizes) og farger med [data-color](/no/fundamentals/code/colors). Komponenten vil arve nærmeste forelder med disse satt.
-
-
-### CSS-variabler
-Tabell...
-
-### Data-attributter
-Tabell...
 
 ## React
 
