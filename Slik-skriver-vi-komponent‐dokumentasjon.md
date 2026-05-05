@@ -108,6 +108,8 @@ Propstabell
 
 Mal for tilgjengelighetsdokumentasjon (med WCAG-referanser)
 
+```md
+
 ## Dette må du sjekke selv
 
 Hvis ...., skal .... Eksempel: ....
@@ -126,3 +128,5 @@ WCAG: [1.3.1 informasjon og relasjoner](https://www.uutilsynet.no/wcag-standarde
 Dette kan være hva som helst som er relevant for den aktuelle komponenten. 
 
 ---
+
+```
