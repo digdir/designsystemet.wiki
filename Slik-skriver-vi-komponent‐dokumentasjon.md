@@ -106,8 +106,6 @@ Propstabell
 
 **FANE: TILGJENGELIGHET**
 
-Mal for tilgjengelighetsdokumentasjon (med WCAG-referanser)
-
 ```md
 
 ## Dette må du sjekke selv
