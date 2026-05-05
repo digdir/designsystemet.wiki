@@ -110,8 +110,6 @@ Mal for tilgjengelighetsdokumentasjon (med WCAG-referanser)
 
 ## Dette må du sjekke selv
 
----
-
 Hvis ...., skal .... Eksempel: ....
 
 WCAG: [1.3.1 informasjon og relasjoner](https://www.uutilsynet.no/wcag-standarden/131-informasjon-og-relasjoner-niva/90)
@@ -126,11 +124,5 @@ WCAG: [1.3.1 informasjon og relasjoner](https://www.uutilsynet.no/wcag-standarde
 
 ## Annen relevant informasjon
 Dette kan være hva som helst som er relevant for den aktuelle komponenten. 
-
-## Ressurser
-- WCAG 2.1 Retningslinjer
-- ARIA Authoring Practices
-- Lenke til w3c mønster for tab hvis aktuelt (der står det om tastaturnavigasjon)
-
 
 ---
