@@ -19,7 +19,7 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 
 | Produkt                 | Område | Produkteier / kontaktperson| Frontend teknologi   | Status             | Synlighet    | Kommentar                                         
 |-------------------------|--------|----------------------------|----------------------|--------------------|--------------|-----------------
-| Altinn Docs             | BOD    | Ukjent                     | Astro                | 🔴 Lav bruk       | Lav          | -   
+| Altinn Docs             | BOD    | Ronny Birkeli              | Astro                | 🔴 Lav bruk       | Lav          | -   
 | Altinn Innboks          | BOD    | Mette Saltnes              | React(?)             | 🟡 Middels bruk   | Middels      | -   
 | Altinn infoportal       | FELLES | Roger Stenbakk Olsen       | React(?)             | 🟢 God bruk       | Høy          | -   
 | Altinn Studio           | BOD    | Ronny Birkeli              | React                | 🟢 God bruk       | Middels      | -                                                                      
