@@ -21,12 +21,20 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 | Data.norge.no           | BOD    | Eli Helen Korsan        | Next.js / React      | 🟢 God bruk       | Høy          | -           
 | Datalandsbyen           | BOD    | Eli Helen Korsan        | NodeBB               | 🔴 Lav bruk       | Middels      | Ser ut til å bruke en forum løsning.
 | Designsystemet.no       | BOD    | Marianne Røsvik         | React router         | 🟢 God bruk       | Høy          | -    
-| Digdir.no               | FEL    | Wanda Smalsundmo        | Drupal               | 🟡 Middels bruk   | Høy          | Bruker Designsystemet CSS   
+| Digdir.no               | FEL    | Ukjent                  | Drupal               | 🟡 Middels bruk   | Høy          | Bruker Designsystemet CSS 
+| Digdir docs             | FEL    | Ukjent                  | Drupal               | 🔴 Lav bruk       | Lav          | -  
+| Digdir status           | FEL    | Wanda Smalsundmo        | Drupal               | 🔴 Lav bruk       | Middels      | Bruker Atlassian løsning  
 | Digdir årsrapport 2024  | FEL    | Ukjent                  | Drupal               | 🟡 Middels bruk   | Middels      | Bruker Designsystemet CSS 
 | Digdir årsrapport 2025  | FEL    | Ukjent                  | Drupal               | 🟡 Middels bruk   | Middels      | Bruker Designsystemet CSS  
+| eInnsyn.no              | FEL    | John Eivind Presterud   | Drupal               | 🟡 Middels bruk   | Høy          | Bruker litt Designsystemet CSS
+| ELMA                    | FEL    | Sture Domaas Førre      | Ukjent               | 🔴 Lav bruk       | Middels      | Inlogget løsning 
+| ID-porten               | FEL    | Ukjent                  | Drupal               | 🟡 Middels bruk   | Høy          | Bruker litt Designsystemet CSS  
+| Minid.no (ikke beta)    | FEL    | Sindre Ramung           | Web components       | 🟢 God bruk       | Middels      | -    
 | Norge.no (ikke beta)    | FEL    | Ukjent                  | React router         | 🟢 God bruk       | Høy          | -      
+| Norsk lysningsblad      | FEL    | Ukjent                  | Drupal               | 🔴 Lav bruk       | Middels      | -      
 | Profilveilederen        | FEL    | KOM                     | Drupal               | 🟡 Middels bruk   | Lav          | -      
 | Prosjektveiviseren      | FEL    | KOM                     | Drupal               | 🟡 Middels bruk   | Middels      | -      
 | Samarbeidsportalen      | FEL    | Miriam Høyheim Lægreid  | Drupal               | 🟡 Middels bruk   | Høy          | Bruker Designsystemet CSS           
 | Transportportal.no      | BOD    | Tverr. samarbeid        | Next.js / React(?)   | 🔴 Lav bruk       | Middels      | -            
+| UUstatus.no             | FEL    | Dag Ove Eggum           | Drupal               | 🟡 Middels bruk   | Høy          | Bruker Designsystemet CSS  
 | UUtilsynet.no           | FEL    | Malin Øvrebø            | Drupal               | 🟡 Middels bruk   | Høy          | Bruker Designsystemet CSS                             
