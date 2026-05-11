@@ -33,6 +33,7 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 | eInnsyn.no              | FEL    | John Eivind Presterud      | Drupal               | 🟡 Middels bruk   | Høy          | Bruker litt Designsystemet CSS
 | ELMA                    | FEL    | Sture Domaas Førre         | Ukjent               | 🔴 Lav bruk       | Middels      | Innlogget, lukket løsning 
 | ID-porten               | FEL    | Nils Jarle Haugen          | Java / Thymeleaf     | 🟡 Middels bruk   | Høy          | Bruker litt Designsystemet CSS  
+| Kundetjenester          | FEL    | Erlend Husabø              | React                | 🟡 Middels bruk  | Middels      | Selvbetjeningsløsning mot kunder  
 | Minid.no                | FEL    | Sindre Ramung              | Web components       | 🟢 God bruk       | Middels      | -    
 | Norge.no (ikke beta)    | FELLES | Miriam Høyheim Lægreid     | React router         | 🟢 God bruk       | Høy          | -      
 | Norsk lysningsblad      | FEL    | Tommy Skjerven             | Drupal               | 🔴 Lav bruk       | Lav          | -      
