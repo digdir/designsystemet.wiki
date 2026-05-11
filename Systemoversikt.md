@@ -21,7 +21,7 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 |-------------------------|--------|----------------------------|----------------------|--------------------|--------------|-----------------
 | Altinn Docs             | BOD    | Ukjent                     | Astro                | 🔴 Lav bruk       | Lav          | -   
 | Altinn Innboks          | BOD    | Mette Saltnes              | React(?)             | 🟡 Middels bruk   | Middels      | -   
-| Altinn infoportal       | FELLES | Ukjent                     | React(?)             | 🟢 God bruk       | Høy          | -   
+| Altinn infoportal       | FELLES | Roger Stenbakk Olsen       | React(?)             | 🟢 God bruk       | Høy          | -   
 | Altinn Studio           | BOD    | Ronny Birkeli              | React                | 🟢 God bruk       | Middels      | -                                                                      
 | Baksia                  | BOD    | Felles / dugnadsbasert     | Hugo                 | 🔴 Lav bruk       | Lav          | -                                            
 | Data.norge.no           | BOD    | Eli Helen Korsan           | Next.js / React      | 🟢 God bruk       | Høy          | -           
@@ -36,7 +36,7 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 | ELMA                    | FEL    | Sture Domaas Førre         | Ukjent               | 🔴 Lav bruk       | Middels      | Innlogget, lukket løsning 
 | ID-porten               | FEL    | Nils Jarle Haugen          | Java / Thymeleaf     | 🟡 Middels bruk   | Høy          | Bruker litt Designsystemet CSS  
 | Minid.no                | FEL    | Sindre Ramung              | Web components       | 🟢 God bruk       | Middels      | -    
-| Norge.no (ikke beta)    | FELLES | Ukjent                     | React router         | 🟢 God bruk       | Høy          | -      
+| Norge.no (ikke beta)    | FELLES | Miriam Høyheim Lægreid     | React router         | 🟢 God bruk       | Høy          | -      
 | Norsk lysningsblad      | FEL    | Ukjent                     | Drupal               | 🔴 Lav bruk       | Middels      | -      
 | Profilveilederen        | FEL    | KOM                        | Drupal               | 🟡 Middels bruk   | Lav          | -      
 | Prosjektveiviseren      | FEL    | KOM                        | Drupal               | 🟡 Middels bruk   | Middels      | -      
