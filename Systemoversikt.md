@@ -3,14 +3,21 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 **Status:** I hvor stor grad Designsystemet blir brukt i produktet. God betyr at komponenter er tatt i bruk i kode.
 
 **Synlighet:** Hvor synlig eller hvor mange brukere produktet har.
+* **Høy:** Tydelig ekstern Digdir-flate eller har mange sluttbrukere
+* **Middels:** Eksternt tilgjengelig, men har en smalere målgruppe, for eksempel tjenesteeiere, utviklere, fagmiljøer eller virksomheter.
+* **Lav:** Produktet er primært internt, dokumenterende, administrativt, lite besøkt, eller rettet mot en avgrenset gruppe.
 
 **Område:** BOD (Brukeropplevelse og Datadeling), FEL (Fellesløsninger) og FELLES (på tvers i Digdir).
 
 ## Alle produkter:
 
-| Produkt           | Område | Produkteier          | Frontend teknologi   | Status             | Synlighet    | Kommentar                                         
-|-------------------|--------|----------------------|----------------------|--------------------|--------------|-----------------
-| Altinn Studio     | BOD    | Ronny Birkeli        | React                | 🟢 God bruk       | Middels      | Kommentar                    
-| Altinn Innboks    | BOD    | Mette Saltnes        | Ukjent               | 🟡 Middels bruk   | Middels      | -                                                  
-| Altinn Docs       | BOD    | Ukjent               | Astro                | 🔴 Lav bruk       | Lav          | -                                                 
-| Data.norge.no     | BOD    | Eli Helen Korsan     | Next.js / React      | 🟢 God bruk       | Høy          | -                                                 
+| Produkt              | Område | Produkteier            | Frontend teknologi   | Status             | Synlighet    | Kommentar                                         
+|----------------------|--------|------------------------|----------------------|--------------------|--------------|-----------------
+| Altinn Studio        | BOD    | Ronny Birkeli          | React                | 🟢 God bruk       | Middels      | -                    
+| Altinn Innboks       | BOD    | Mette Saltnes          | React(?)             | 🟡 Middels bruk   | Middels      | -                                                  
+| Altinn Docs          | BOD    | Ukjent                 | Astro                | 🔴 Lav bruk       | Lav          | -      
+| Baksia               | BOD    | Felles / dugnadsbasert | Hugo                 | 🔴 Lav bruk       | Lav          | -                                            
+| Data.norge.no        | BOD    | Eli Helen Korsan       | Next.js / React      | 🟢 God bruk       | Høy          | -           
+| Datalandsbyen        | BOD    | Eli Helen Korsan       | NodeBB               | 🔴 Lav bruk       | Middels      | Ser ut til å bruke en forum løsning.             
+| Felles datakatalog   | BOD    | Eli Helen Korsan       | Next.js / React      | 🔴 Lav bruk       | Middels      | -       
+| Datalandsbyen        | BOD    | Eli Helen Korsan       | Next.js / React      | 🔴 Lav bruk       | Middels      | -                                        
