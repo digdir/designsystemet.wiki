@@ -28,7 +28,7 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 | Digdir årsrapport 2025  | FEL    | Ukjent                  | Drupal               | 🟡 Middels bruk   | Middels      | Bruker Designsystemet CSS  
 | eInnsyn.no              | FEL    | John Eivind Presterud   | Drupal               | 🟡 Middels bruk   | Høy          | Bruker litt Designsystemet CSS
 | ELMA                    | FEL    | Sture Domaas Førre      | Ukjent               | 🔴 Lav bruk       | Middels      | Inlogget løsning 
-| ID-porten               | FEL    | Ukjent                  | Drupal               | 🟡 Middels bruk   | Høy          | Bruker litt Designsystemet CSS  
+| ID-porten               | FEL    | Ukjent                  | Java / Thymeleaf     | 🟡 Middels bruk   | Høy          | Bruker litt Designsystemet CSS  
 | Minid.no (ikke beta)    | FEL    | Sindre Ramung           | Web components       | 🟢 God bruk       | Middels      | -    
 | Norge.no (ikke beta)    | FEL    | Ukjent                  | React router         | 🟢 God bruk       | Høy          | -      
 | Norsk lysningsblad      | FEL    | Ukjent                  | Drupal               | 🔴 Lav bruk       | Middels      | -      
