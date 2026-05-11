@@ -37,7 +37,7 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 | ID-porten               | FEL    | Nils Jarle Haugen          | Java / Thymeleaf     | 🟡 Middels bruk   | Høy          | Bruker litt Designsystemet CSS  
 | Minid.no                | FEL    | Sindre Ramung              | Web components       | 🟢 God bruk       | Middels      | -    
 | Norge.no (ikke beta)    | FELLES | Miriam Høyheim Lægreid     | React router         | 🟢 God bruk       | Høy          | -      
-| Norsk lysningsblad      | FEL    | Ukjent                     | Drupal               | 🔴 Lav bruk       | Middels      | -      
+| Norsk lysningsblad      | FEL    | Ukjent                     | Drupal               | 🔴 Lav bruk       | Lav          | -      
 | Profilveilederen        | FEL    | KOM                        | Drupal               | 🟡 Middels bruk   | Lav          | -      
 | Prosjektveiviseren      | FEL    | KOM                        | Drupal               | 🟡 Middels bruk   | Middels      | -      
 | Samarbeidsportalen      | FEL    | Miriam Høyheim Lægreid     | Drupal               | 🟡 Middels bruk   | Høy          | Bruker Designsystemet CSS           
