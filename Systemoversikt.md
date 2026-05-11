@@ -43,5 +43,5 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 | Prosjektveiviseren      | FEL    | KOM                        | Drupal               | 🟡 Middels bruk   | Middels      | -      
 | Samarbeidsportalen      | FEL    | Miriam Høyheim Lægreid     | Drupal               | 🟡 Middels bruk   | Høy          | Bruker Designsystemet CSS           
 | Transportportal.no      | BOD    | Tverr. samarbeid           | Next.js / React(?)   | 🔴 Lav bruk       | Middels      | -            
-| UUstatus.no             | FEL    | Dag Ove Eggum              | Drupal               | 🟡 Middels bruk   | Høy          | Bruker Designsystemet CSS  
-| UUtilsynet.no           | FEL    | Malin Øvrebø               | Drupal               | 🟡 Middels bruk   | Høy          | Bruker Designsystemet CSS                             
+| UUstatus.no             | TIL    | Dag Ove Eggum              | Drupal               | 🟡 Middels bruk   | Høy          | Bruker Designsystemet CSS  
+| UUtilsynet.no           | TIL    | Malin Øvrebø               | Drupal               | 🟡 Middels bruk   | Høy          | Bruker Designsystemet CSS                             
