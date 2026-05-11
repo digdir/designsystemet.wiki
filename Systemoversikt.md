@@ -11,13 +11,17 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 
 ## Alle produkter:
 
-| Produkt              | Område | Produkteier            | Frontend teknologi   | Status             | Synlighet    | Kommentar                                         
-|----------------------|--------|------------------------|----------------------|--------------------|--------------|-----------------
-| Altinn Studio        | BOD    | Ronny Birkeli          | React                | 🟢 God bruk       | Middels      | -                    
-| Altinn Innboks       | BOD    | Mette Saltnes          | React(?)             | 🟡 Middels bruk   | Middels      | -                                                  
-| Altinn Docs          | BOD    | Ukjent                 | Astro                | 🔴 Lav bruk       | Lav          | -      
-| Baksia               | BOD    | Felles / dugnadsbasert | Hugo                 | 🔴 Lav bruk       | Lav          | -                                            
-| Data.norge.no        | BOD    | Eli Helen Korsan       | Next.js / React      | 🟢 God bruk       | Høy          | -           
-| Datalandsbyen        | BOD    | Eli Helen Korsan       | NodeBB               | 🔴 Lav bruk       | Middels      | Ser ut til å bruke en forum løsning.             
-| Felles datakatalog   | BOD    | Eli Helen Korsan       | Next.js / React      | 🔴 Lav bruk       | Middels      | -       
-| Datalandsbyen        | BOD    | Eli Helen Korsan       | Next.js / React      | 🔴 Lav bruk       | Middels      | -                                        
+| Produkt                | Område | Produkteier            | Frontend teknologi   | Status             | Synlighet    | Kommentar                                         
+|------------------------|--------|------------------------|----------------------|--------------------|--------------|-----------------
+| Altinn Docs            | BOD    | Ukjent                 | Astro                | 🔴 Lav bruk       | Lav          | -   
+| Altinn Innboks         | BOD    | Mette Saltnes          | React(?)             | 🟡 Middels bruk   | Middels      | -   
+| Altinn infoportal      | BOD    | Ukjent                 | React(?)             | 🟢 God bruk       | Høy          | -   
+| Altinn Studio          | BOD    | Ronny Birkeli          | React                | 🟢 God bruk       | Middels      | -                                                                      
+| Baksia                 | BOD    | Felles / dugnadsbasert | Hugo                 | 🔴 Lav bruk       | Lav          | -                                            
+| Data.norge.no          | BOD    | Eli Helen Korsan       | Next.js / React      | 🟢 God bruk       | Høy          | -           
+| Datalandsbyen          | BOD    | Eli Helen Korsan       | NodeBB               | 🔴 Lav bruk       | Middels      | Ser ut til å bruke en forum løsning.
+| Designsystemet.no      | BOD    | Marianne Røsvik        | React router         | 🟢 God bruk       | Høy          | -    
+| Digdir.no              | FEL    | Wanda Smalsundmo       | Drupal               | 🟡 Middels bruk   | Høy          | Bruker Designsystemet CSS    
+| Norge.no (ikke beta)   | FEL    | Ukjent                 | Next.js / React(?)   | 🟢 God bruk       | Høy          | -               
+| Transportportal.no     | BOD    | Tverr. samarbeid       | Next.js / React(?)   | 🔴 Lav bruk       | Middels      | -            
+| UUtilsynet.no          | FEL    | Malin Øvrebø           | Drupal               | 🟡 Middels bruk   | Høy          | Bruker Designsystemet CSS                             
