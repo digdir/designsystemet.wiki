@@ -13,4 +13,4 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 | Altinn Studio     | BOD    | Ronny Birkeli        | React                | 🟢 God bruk       | Middels      | Kommentar                    
 | Altinn Innboks    | BOD    | Mette Saltnes        | Ukjent               | 🟡 Middels bruk   | Middels      | -                                                  
 | Altinn Docs       | BOD    | Ukjent               | Astro                | 🔴 Lav bruk       | Lav          | -                                                 
-| Data.norge.no     | BOD    | Eli Helen Korsan     | Next.js / React      | 🟢 God bruk       | Lav          | -                                                 
+| Data.norge.no     | BOD    | Eli Helen Korsan     | Next.js / React      | 🟢 God bruk       | Høy          | -                                                 
