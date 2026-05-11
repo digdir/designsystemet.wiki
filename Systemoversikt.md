@@ -36,7 +36,7 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 | ID-porten               | FEL    | Nils Jarle Haugen          | Java / Thymeleaf     | 🟡 Middels bruk   | Høy          | Bruker litt Designsystemet CSS 
 | KI.norge.no             | FEL    | Benjamin Brodie            | Astro / React        | 🟡 Middels bruk   | Høy          | -  
 | Kundetjenester          | FEL    | Erlend Husabø              | React                | 🟡 Middels bruk   | Middels       | Selvbetjeningsløsning mot kunder  
-| MinId.no                | FEL    | Sindre Ramung              | Web components       | 🟢 God bruk       | Middels      | -    
+| MinId.no                | FEL    | Sindre Ramung              | Web components       | 🔴 Lav bruk       | Middels      | -    
 | MinId lommebok          | FEL    | Sindre Ramung              | iOS / Android        | 🔴 Lav bruk       | Middels      | -    
 | Norge.no (ikke beta)    | FELLES | Miriam Høyheim Lægreid     | React router         | 🟢 God bruk       | Høy          | -      
 | Norsk lysningsblad      | FEL    | Tommy Skjerven             | Drupal               | 🔴 Lav bruk       | Lav          | -      
