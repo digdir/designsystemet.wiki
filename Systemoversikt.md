@@ -24,7 +24,7 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 | Altinn infoportal       | FELLES | Roger Stenbakk Olsen       | React(?)             | 🟢 God bruk       | Høy          | -   
 | Altinn Studio           | BOD    | Ronny Birkeli              | React                | 🟢 God bruk       | Middels      | -                                                                      
 | Baksia                  | BOD    | Felles / dugnadsbasert     | Hugo                 | 🔴 Lav bruk       | Lav          | -      
-| Data.altinn.no          | BOD    | Erlend Oksvoll             | Ukjent.              | 🔴 Lav bruk       | Lav          | -                                                 
+| Data.altinn.no          | BOD    | Erlend Oksvoll             | Hugo                 | 🔴 Lav bruk       | Lav          | -                                                 
 | Data.norge.no           | BOD    | Eli Helen Korsan           | Next.js / React      | 🟢 God bruk       | Høy          | -           
 | Datalandsbyen           | BOD    | Eli Helen Korsan           | NodeBB               | 🔴 Lav bruk       | Middels      | Ser ut til å bruke en forum løsning.
 | Designsystemet.no       | FELLES | Marianne Røsvik            | React router         | 🟢 God bruk       | Høy          | -    
