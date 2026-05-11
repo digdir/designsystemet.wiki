@@ -1,13 +1,19 @@
 Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut mot brukere. Målet med denne oversikten er å få kontroll over hvordan Designsystemet blir brukt rundt i de ulike løsningene.
 
-**Status:** I hvor stor grad Designsystemet blir brukt i produktet. God betyr at komponenter er tatt i bruk i kode.
+**Status:** I hvor stor grad Designsystemet blir brukt i en løsning.
+* **God**: Komponenter og CSS blir brukt aktivt i løsningen.
+* **Middels**: Deler av løsningen bruker Designsystemet. For eksempel kun CSS, men ikke komponenter direkte.
+* **Lav**: Bruker ikke Designsystemet eller i veldig liten grad.
 
 **Synlighet:** Hvor synlig eller hvor mange brukere produktet har.
 * **Høy:** Tydelig ekstern Digdir-flate eller har mange sluttbrukere
 * **Middels:** Eksternt tilgjengelig, men har en smalere målgruppe, for eksempel tjenesteeiere, utviklere, fagmiljøer eller virksomheter.
 * **Lav:** Produktet er primært internt, dokumenterende, administrativt, lite besøkt, eller rettet mot en avgrenset gruppe.
 
-**Område:** BOD (Brukeropplevelse og Datadeling), FEL (Fellesløsninger) og FELLES (på tvers i Digdir).
+**Område:** 
+* BOD (Brukeropplevelse og  Datadeling)
+* FEL (Fellesløsninger)  
+* FELLES (på tvers i Digdir)
 
 ## Alle produkter:
 
