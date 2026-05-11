@@ -34,8 +34,8 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 | eInnsyn.no              | FEL    | John Eivind Presterud      | React                | 🔴 Lav bruk       | Høy          | -
 | ELMA                    | FEL    | Sture Domaas Førre         | Spring Boot          | 🔴 Lav bruk       | Middels      | Innlogget, lukket løsning 
 | ID-porten               | FEL    | Nils Jarle Haugen          | Java / Thymeleaf     | 🟡 Middels bruk   | Høy          | Bruker litt Designsystemet CSS 
-| KI Norge                | Ukjent | Ukjent                     | Ukjent               | Ukjent             | Høy          | -  
-| Kundetjenester          | FEL    | Erlend Husabø              | React                | 🟡 Middels bruk  | Middels       | Selvbetjeningsløsning mot kunder  
+| KI.norge.no             | FEL    | Benjamin Brodie            | Astro / React        | 🟡 Middels bruk   | Høy          | -  
+| Kundetjenester          | FEL    | Erlend Husabø              | React                | 🟡 Middels bruk   | Middels       | Selvbetjeningsløsning mot kunder  
 | MinId.no                | FEL    | Sindre Ramung              | Web components       | 🟢 God bruk       | Middels      | -    
 | MinId lommebok          | FEL    | Sindre Ramung              | iOS / Android        | 🔴 Lav bruk       | Middels      | -    
 | Norge.no (ikke beta)    | FELLES | Miriam Høyheim Lægreid     | React router         | 🟢 God bruk       | Høy          | -      
