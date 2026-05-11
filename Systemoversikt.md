@@ -29,9 +29,7 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 | Designsystemet.no       | FELLES | Marianne Røsvik            | React router         | 🟢 God bruk       | Høy          | -    
 | Digdir.no               | FEL    | Wanda Smalsundmo           | Drupal               | 🟡 Middels bruk   | Høy          | Bruker Designsystemet CSS 
 | Digdir docs             | FEL    | Jørgen Binningsbø          | Drupal               | 🔴 Lav bruk       | Lav          | -  
-| Digdir status           | FEL    | Thor Kristian Sortevik     | Drupal               | 🔴 Lav bruk       | Middels      | Bruker Atlassian løsning  
-| Digdir årsrapport 2024  | FEL    | KOM                        | Drupal               | 🟡 Middels bruk   | Middels      | Bruker Designsystemet CSS 
-| Digdir årsrapport 2025  | FEL    | KOM                        | Drupal               | 🟡 Middels bruk   | Middels      | Bruker Designsystemet CSS  
+| Digdir status           | FEL    | Thor Kristian Sortevik     | Drupal               | 🔴 Lav bruk       | Middels      | Bruker Atlassian løsning   
 | eInnsyn.no              | FEL    | John Eivind Presterud      | Drupal               | 🟡 Middels bruk   | Høy          | Bruker litt Designsystemet CSS
 | ELMA                    | FEL    | Sture Domaas Førre         | Ukjent               | 🔴 Lav bruk       | Middels      | Innlogget, lukket løsning 
 | ID-porten               | FEL    | Nils Jarle Haugen          | Java / Thymeleaf     | 🟡 Middels bruk   | Høy          | Bruker litt Designsystemet CSS  
