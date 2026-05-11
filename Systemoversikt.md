@@ -6,7 +6,7 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 * **Lav**: Bruker ikke Designsystemet eller i veldig liten grad.
 
 **Synlighet:** Hvor synlig eller hvor mange brukere produktet har.
-* **Høy:** Tydelig ekstern Digdir-flate eller har mange sluttbrukere
+* **Høy:** Tydelig, ekstern Digdir-flate eller har mange sluttbrukere.
 * **Middels:** Eksternt tilgjengelig, men har en smalere målgruppe, for eksempel tjenesteeiere, utviklere, fagmiljøer eller virksomheter.
 * **Lav:** Produktet er primært internt, dokumenterende, administrativt, lite besøkt, eller rettet mot en avgrenset gruppe.
 
