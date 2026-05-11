@@ -32,7 +32,7 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 | Digdir docs             | FEL    | Jørgen Binningsbø          | Jekyll               | 🔴 Lav bruk       | Lav          | -  
 | Digdir status           | FEL    | Thor Kristian Sortevik     | Atlassian            | 🔴 Lav bruk       | Middels      | Bruker Atlassian løsning   
 | eInnsyn.no              | FEL    | John Eivind Presterud      | React                | 🔴 Lav bruk       | Høy          | -
-| ELMA                    | FEL    | Sture Domaas Førre         | Ukjent               | 🔴 Lav bruk       | Middels      | Innlogget, lukket løsning 
+| ELMA                    | FEL    | Sture Domaas Førre         | Spring Boot          | 🔴 Lav bruk       | Middels      | Innlogget, lukket løsning 
 | ID-porten               | FEL    | Nils Jarle Haugen          | Java / Thymeleaf     | 🟡 Middels bruk   | Høy          | Bruker litt Designsystemet CSS 
 | KI Norge                | Ukjent | Ukjent                     | Ukjent               | Ukjent             | Høy          | -  
 | Kundetjenester          | FEL    | Erlend Husabø              | React                | 🟡 Middels bruk  | Middels       | Selvbetjeningsløsning mot kunder  
