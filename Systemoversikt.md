@@ -6,7 +6,7 @@ Her finner du en oversikt over alle Digdir sine produkter som har grensesnitt ut
 
 **Område:** BOD (Brukeropplevelse og Datadeling), FEL (Fellesløsninger) og FELLES (på tvers i Digdir).
 
-## Produktoversikt:
+## Alle produkter:
 
 | Produkt           | Område | Produkteier          | Frontend teknologi   | Status             | Synlighet    | Kommentar                                         
 |-------------------|--------|----------------------|----------------------|--------------------|--------------|-----------------
