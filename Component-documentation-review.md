@@ -1,6 +1,6 @@
 Component | Reviewed
 -- | --
-Alert | -- mai 2026
+Alert | 00 mai 2026
 Avatar |  
 Avatar stack |  
 Badge |  
