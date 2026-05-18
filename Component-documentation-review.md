@@ -1,6 +1,8 @@
+<html><head></head><body><h1>Component documentation review</h1>
+
 Component | Reviewed
 -- | --
-Alert | 00 mai 2026
+Alert |  add date here
 Avatar |  
 Avatar stack |  
 Badge |  
@@ -36,11 +38,6 @@ Textarea |  
 Textfield |  
 Toggle group |  
 Tooltip |  
-Typografi |  
-Heading |  
-Label |  
-Paragraph |  
-Validation message |  
 
 </body></html># Component documentation review
 
@@ -82,7 +79,11 @@ Validation message |  
 | [[Textfield](https://designsystemet.no/no/components/docs/textfield/overview)](https://designsystemet.no/no/components/docs/textfield/overview) | |
 | [[Toggle group](https://designsystemet.no/no/components/docs/toggle-group/overview)](https://designsystemet.no/no/components/docs/toggle-group/overview) | |
 | [[Tooltip](https://designsystemet.no/no/components/docs/tooltip/overview)](https://designsystemet.no/no/components/docs/tooltip/overview) | |
-| **Typografi** | |
+
+## Typography
+
+| Component | Reviewed |
+|---|---|
 | [[Heading](https://designsystemet.no/no/components/docs/heading/overview)](https://designsystemet.no/no/components/docs/heading/overview) | |
 | [[Label](https://designsystemet.no/no/components/docs/label/overview)](https://designsystemet.no/no/components/docs/label/overview) | |
 | [[Paragraph](https://designsystemet.no/no/components/docs/paragraph/overview)](https://designsystemet.no/no/components/docs/paragraph/overview) | |
