@@ -1,49 +1,6 @@
-<html><head></head><body><h1>Component documentation review</h1>
-
-Component | Reviewed
--- | --
-Alert |  add date here
-Avatar |  
-Avatar stack |  
-Badge |  
-Breadcrumbs |  
-Button |  
-Card |  
-Checkbox |  
-Chip |  
-Details |  
-Dialog |  
-Divider |  
-Dropdown |  
-Error summary |  
-Field |  
-Fieldset |  
-Input |  
-Link |  
-List |  
-Pagination |  
-Popover |  
-Radio |  
-Search |  
-Select |  
-Skeleton |  
-Skip link |  
-Spinner |  
-Suggestion |  
-Switch |  
-Table |  
-Tabs |  
-Tag |  
-Textarea |  
-Textfield |  
-Toggle group |  
-Tooltip |  
-
-</body></html># Component documentation review
-
 | Component | Reviewed |
 |---|---|
-| [[Alert](https://designsystemet.no/no/components/docs/alert/overview)](https://designsystemet.no/no/components/docs/alert/overview) | |
+| [[Alert](https://designsystemet.no/no/components/docs/alert/overview)](https://designsystemet.no/no/components/docs/alert/overview) | date here |
 | [[Avatar](https://designsystemet.no/no/components/docs/avatar/overview)](https://designsystemet.no/no/components/docs/avatar/overview) | |
 | [[Avatar stack](https://designsystemet.no/no/components/docs/avatar-stack/overview)](https://designsystemet.no/no/components/docs/avatar-stack/overview) | |
 | [[Badge](https://designsystemet.no/no/components/docs/badge/overview)](https://designsystemet.no/no/components/docs/badge/overview) | |
