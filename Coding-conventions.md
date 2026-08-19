@@ -29,3 +29,8 @@ we should document some of our coding conventions.
 - Use CSS property name in component tokens its applied to (ie `--dsc-button-padding-block`)
 - Every time we set a `background` on an element, it must also have a *token* for `color`.
 - Every time the `background` is `transparent`, the `color` must have the value `currentColor`.
+
+**WEB:**
+- All components should work inside and outside DOM
+- Testing should work in both headless browsers and emulated DOM environments such as JSDOM/HappyDOM
+- Performance is key
