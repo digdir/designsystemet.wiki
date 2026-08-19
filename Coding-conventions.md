@@ -31,6 +31,6 @@ we should document some of our coding conventions.
 - Every time the `background` is `transparent`, the `color` must have the value `currentColor`.
 
 **WEB:**
-- All components should work inside and outside DOM
-- Testing should work in both headless browsers and emulated DOM environments such as JSDOM/HappyDOM
+- Always make sure components work both inside and outside ShadowDOM
+- Always testing in both headless browsers and emulated DOM environments such as JSDOM/HappyDOM
 - Performance is key
