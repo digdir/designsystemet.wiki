@@ -5,7 +5,7 @@
 | [Avatar stack](https://designsystemet.no/no/components/docs/avatar-stack/overview) | 29.06.26 |
 | [Badge](https://designsystemet.no/no/components/docs/badge/overview) | 07.08.26 |
 | [Breadcrumbs](https://designsystemet.no/no/components/docs/breadcrumbs/overview) | 07.08.26 |
-| [Button](https://designsystemet.no/no/components/docs/button/overview) | |
+| [Button](https://designsystemet.no/no/components/docs/button/overview) | 21.08.26 |
 | [Card](https://designsystemet.no/no/components/docs/card/overview) | |
 | [Checkbox](https://designsystemet.no/no/components/docs/checkbox/overview) | |
 | [Chip](https://designsystemet.no/no/components/docs/chip/overview) | |
