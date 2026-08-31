@@ -10,13 +10,13 @@ For Designsystemet, the public API includes all documented component APIs (inclu
 
 ## Not breaking
 We treat the following changes as not breaking:
-- Bug fixes
-- Internal refactoring
+- Bug fixes.
+- Internal refactoring.
+- Performance improvements.
 - Adding new features such as components, props, variants, tokens or configuration.
-- Performance improvements
-- Documentation updates
-- Minor visual refinements that do not require consumer changes
-- Changes to undocumented features, such as exported functions, config
+- Documentation updates.
+- Minor visual refinements that do not require consumer changes.
+- Changes to undocumented features.
 - Changes to experimental/unstable features or components. Changes will be documented and notified when released.
 
 ## Backwards compatibility
