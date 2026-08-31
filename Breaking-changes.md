@@ -12,12 +12,12 @@ For Designsystemet, the public API includes all documented component APIs (inclu
 We treat the following changes as not breaking:
 - Bug fixes
 - Internal refactoring
-- New components, props, variants, or tokens
+- Adding new features such as components, props, variants, tokens or configuration.
 - Performance improvements
 - Documentation updates
 - Minor visual refinements that do not require consumer changes
 - Changes to undocumented features, such as exported functions, config
-- Changes to experimental/unstable components or features.
+- Changes to experimental/unstable features or components. Changes will be documented and notified when released.
 
 ## Backwards compatibility
 We provide backwards compatibility whenever practical. When backwards compatibility is not possible, deprecate first when feasible and document the migration path.
