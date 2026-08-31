@@ -1,4 +1,3 @@
-# Breaking changes
 A breaking change is any change that requires consumers to modify their implementation when upgrading Designsystemet. Breaking changes are released only in **major** versions, following Semantic Versioning.
 
 For Designsystemet, the public API includes all documented component APIs (including React and web components), CSS variables, design tokens, documented data attributes, accessibility behaviour, and Figma components.
