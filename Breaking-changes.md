@@ -8,6 +8,10 @@ For Designsystemet, the public API includes all documented component APIs (inclu
 - Changing callback signatures or prop types.
 - Significant visual changes that alter the documented appearance, behaviour, or layout of a component.
 
+## Deprecation
+
+When breaking changes are planned, the feature will be marked as deprecated to signal that bigger changes are coming. Deprecated features will function as normally until next major version before they are changed. All deprecated features will have a migration-guide provided when they are removed.
+
 ## Not breaking
 We treat the following changes as not breaking:
 - Bug fixes.
