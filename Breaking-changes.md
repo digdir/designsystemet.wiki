@@ -3,16 +3,18 @@ A breaking change is any change that requires consumers to modify their implemen
 For Designsystemet, the public API includes all documented component APIs (including React and web components), CSS variables, design tokens, documented data attributes, accessibility behaviour, and Figma components.
 
 ## We treat the following as breaking
+
 - Removing or renaming components, props, tokens, CSS variables, or documented data attributes without compatibility fallbacks.
-- Changing documented HTML structure that consumers may depend on.
+- Changing documented HTML structure that consumers may depend on. (this does not include internal react DOM strucutre)
 - Changing callback signatures or prop types.
 - Significant visual changes that alter the documented appearance, behaviour, or layout of a component.
 
 ## Deprecation
 
-When breaking changes are planned, the feature will be marked as deprecated to signal that bigger changes are coming. Deprecated features will function as normally until next major version before they are changed. All deprecated features will have a migration-guide provided when they are removed.
+When breaking changes are planned, the feature will be marked as deprecated to signal that bigger changes are coming. Deprecated features will function as normal until next major version before they are changed. All deprecated features will have a migration-guide provided when they are removed.
 
 ## Not breaking
+
 We treat the following changes as not breaking:
 - Bug fixes.
 - Internal refactoring.
@@ -24,4 +26,4 @@ We treat the following changes as not breaking:
 - Changes to experimental/unstable features or components. Changes will be documented and notified when released.
 
 ## Backwards compatibility
-We provide backwards compatibility whenever practical. When backwards compatibility is not possible, deprecate first when feasible and document the migration path.
+We provide backwards compatibility whenever practical. When backwards compatibility is not possible, deprecate first when feasable and document the migration path.
