@@ -5,7 +5,7 @@ For Designsystemet, the public API includes all documented component APIs (inclu
 ## We treat the following as breaking
 
 - Removing or renaming components, props, Figma variables, CSS variables, or documented data attributes without compatibility fallbacks.
-- Changing documented HTML structure that consumers may depend on. (this does not include internal react DOM strucutre)
+- Changing documented HTML, CSS or React structure that consumers may depend on (Note that React output DOM might change).
 - Changing callback signatures or prop types.
 - Significant visual changes that alter the documented appearance, behaviour, or layout of a component.
 
