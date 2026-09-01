@@ -1,10 +1,10 @@
 A breaking change is any change that requires consumers to modify their implementation when upgrading Designsystemet. Breaking changes are released only in **major** versions, following Semantic Versioning.
 
-For Designsystemet, the public API includes all documented component APIs (including React and web components), CSS variables, design tokens, documented data attributes, accessibility behaviour, and Figma components.
+For Designsystemet, the public API includes all documented component APIs (including React and web components), CSS variables, design-tokens, documented data attributes, accessibility behaviour, and Figma components.
 
 ## We treat the following as breaking
 
-- Removing or renaming components, props, tokens, CSS variables, or documented data attributes without compatibility fallbacks.
+- Removing or renaming components, props, Figma variables, CSS variables, or documented data attributes without compatibility fallbacks.
 - Changing documented HTML structure that consumers may depend on. (this does not include internal react DOM strucutre)
 - Changing callback signatures or prop types.
 - Significant visual changes that alter the documented appearance, behaviour, or layout of a component.
@@ -21,6 +21,7 @@ We treat the following changes as not breaking:
 - Documentation updates.
 - Performance improvements.
 - Changes to undocumented features.
+- Internal changes to design-tokens structure.
 - Minor visual refinements that do not require consumer changes.
 - Adding new features such as components, props, variants, tokens or configuration.
 - Changes to experimental/unstable features or components. Changes will be documented and notified when released.
