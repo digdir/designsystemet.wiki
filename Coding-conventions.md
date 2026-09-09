@@ -23,6 +23,7 @@ we should document some of our coding conventions.
 - Use `Component.List` when listing multiple items
 
 **CSS:**
+- Use `--ds-color-*` without mode/color scale specified 
 - Use `background` and not `background-color` in tokens to allow setting advanced values like `linear-gradient`
 - Use `&:not([hidden]) { display:  }` around `display` to support `hidden` attribute
 - Use `--dsc` prefix for component tokens/variables
