@@ -1,5 +1,6 @@
 Designsystemet hjelper deg å oppfylla ca 23 av dei 48 krava som er inkluderte i forskrifta. Dei andre 25 krava påverkar ikkje Designsystemet.\
 Det er framleis mykje ein må sjekka sjølv. Har ein ikkje fokus på UU vil ikkje produktet bli tilgjengeleg, sjølv om komponentane er det. Men Designsystemet gjer jobben mykje enklare og raskare.
+
 -----
 
 ## Krav Designsystemet bidrar til å oppfylle heilt eller delvis
