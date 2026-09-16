@@ -1,6 +1,8 @@
 Sometimes we need to reference other web-sources and other media in our articles and documentation, depending on the nature of the document and the reference itself, we should use a suitable reference-style. these guidelines are for designsystemet.no and takes our [pattern for how to write links (Designsystemet)](https://designsystemet.no/no/patterns/external-links) into consideration. 
 
-References should provide enough information for readers to identify, find and evaluate the source. For online sources this will normally include a descriptive title, the source or publisher, year published (if known) and a link. For books, reports or other non-web sources, provide enough information to identify the publication. If the source require the user to log in or pay to gain access, make sure this is also conveyed.
+References should provide enough information for readers to identify, find and evaluate the source. For online sources this will normally include a descriptive title, the source or publisher, year published (if known) and a link.
+
+Some references may not be available online, such as books, printed publications, internal reports or content behind a paywall. In these cases, provide enough information for readers to identify the source, such as author, publication year, publisher, DOI or ISBN where relevant.
 
 For some references we need to provide some reasoning for why it is used (annotation). If we know the published year of the linked to content, we can also add this to the link-text.
 
