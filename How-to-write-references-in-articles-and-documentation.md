@@ -2,7 +2,11 @@ Sometimes we need to reference other web-sources and other media in our articles
 
 References should provide enough information for readers to identify, find and evaluate the source. For online sources this will normally include a descriptive title, the source or publisher, year published (if known) and a link.
 
+### Offline or not free
+
 Some references may not be available online, such as books, printed publications, internal reports or content behind a paywall. In these cases, provide enough information for readers to identify the source, such as author, publication year, publisher, DOI or ISBN where relevant.
+
+### Annotations
 
 For some references we need to provide some reasoning for why it is used (annotation). If we know the published year of the linked to content, we can also add this to the link-text.
 
