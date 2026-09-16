@@ -42,8 +42,10 @@ The reference is relevant because...
 or 
 
 ```
+<span data-size="sm">
 [title or description of the linked-to content (source)](url)
 The reference is relevant because...
+</span>
 ```
 Would result in, for example:
 
