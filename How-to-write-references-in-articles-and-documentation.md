@@ -20,6 +20,7 @@ would result in:
 ... [pattern for how to write links (Designsystemet)](https://designsystemet.no/no/patterns/external-links) ...
 
 **Inline references directly after a paragraph or at the end of a bulleted point**
+
 These references can in some instances also include a short description of why it is used
 
 ```
