@@ -10,14 +10,16 @@ Some references may not be available online, such as books, printed publications
 
 For some references we need to provide some reasoning for why it is used (annotation). If we know the published year of the linked to content, we can also add this to the link-text.
 
-## Inline reference-links in paragraphs follow the pattern:
+## References inline
 
-`[title or description of the linked-to content (source)](url)`
+**Inline references in paragraphs follow the pattern:**
+
+`[title or description of the referenced content (source)](url)`
 
 would result in:
 ... [pattern for how to write links (Designsystemet)](https://designsystemet.no/no/patterns/external-links) ...
 
-## Inline references directly after a paragraph or at the end of a bulleted point
+**Inline references directly after a paragraph or at the end of a bulleted point**
 These references can in some instances also include a short description of why it is used
 
 ```
@@ -52,7 +54,7 @@ Would result in, for example:
 - [Pattern for how to write links (Designsystemet, 2025)](https://designsystemet.no/no/patterns/external-links).
 This pattern describe why we should include both contextual understandable description for a link, and if not an same-website link, it should also convey the linked to domain (or if well-known, the name of the content owner).
 
-## Reference lists at the end of content
+## Reference at the end of content
 
 Sort your links into two or three categories to give the reader a quick overview:
 - "Standards and rules" (or just "Standards"): These are the laws, patterns, standards, like WCAG or the HTML-spec.
