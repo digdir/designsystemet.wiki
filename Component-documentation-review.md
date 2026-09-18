@@ -6,8 +6,8 @@
 | [Badge](https://designsystemet.no/no/components/docs/badge/overview) | 07.08.26 |
 | [Breadcrumbs](https://designsystemet.no/no/components/docs/breadcrumbs/overview) | 07.08.26 |
 | [Button](https://designsystemet.no/no/components/docs/button/overview) | 21.08.26 |
-| [Card](https://designsystemet.no/no/components/docs/card/overview) | |
-| [Checkbox](https://designsystemet.no/no/components/docs/checkbox/overview) | |
+| [Card](https://designsystemet.no/no/components/docs/card/overview) | We decided to hold off on this one since we want to replace Card with [Primitives — Block, Flex, and Grid](https://github.com/digdir/designsystemet/issues/2492). |
+| [Checkbox](https://designsystemet.no/no/components/docs/checkbox/overview) | 18.09.26 |
 | [Chip](https://designsystemet.no/no/components/docs/chip/overview) | |
 | [Details](https://designsystemet.no/no/components/docs/details/overview) | |
 | [Dialog](https://designsystemet.no/no/components/docs/dialog/overview) | |
