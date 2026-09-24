@@ -22,7 +22,7 @@ We treat the following changes as not breaking:
 - Performance improvements.
 - Changes to undocumented features.
 - Internal changes to design-tokens structure.
-- Minor visual refinements that do not alter consumers visual identity (identity includes i.e. radius, color usage, typographic standards).
+- Minor visual refinements that do not alter consumers visual identity, where identity includes i.e. radius, color usage, typographic standards.
 - Adding new features such as components, props, variants, tokens or configuration.
 - Changes to experimental/unstable features or components. Changes will be documented and notified when released.
 
