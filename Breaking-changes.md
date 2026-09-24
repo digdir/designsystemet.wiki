@@ -7,7 +7,7 @@ For Designsystemet, the public API includes all documented component APIs (inclu
 - Removing or renaming components, props, Figma variables, CSS variables, or documented data attributes without compatibility fallbacks.
 - Changing documented HTML, CSS or React structure that consumers may depend on (Note that React output DOM might change).
 - Changing callback signatures or prop types.
-- Significant visual changes that alter the documented appearance, behaviour, or layout of a component.
+- Significant visual changes that alter the documented appearance, behaviour, surface (size/radius), or layout of a component.
 
 ## Deprecation
 
@@ -22,7 +22,7 @@ We treat the following changes as not breaking:
 - Performance improvements.
 - Changes to undocumented features.
 - Internal changes to design-tokens structure.
-- Minor visual refinements that do not require consumer changes.
+- Minor visual refinements that do not alter consumers visual identity (i.e. radius, color usage, typographic standards).
 - Adding new features such as components, props, variants, tokens or configuration.
 - Changes to experimental/unstable features or components. Changes will be documented and notified when released.
 
