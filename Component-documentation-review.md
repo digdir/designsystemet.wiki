@@ -8,7 +8,7 @@
 | [Button](https://designsystemet.no/no/components/docs/button/overview) | 21.08.26 |
 | [Card](https://designsystemet.no/no/components/docs/card/overview) | We decided to hold off on this one since we want to replace Card with [Primitives — Block, Flex, and Grid](https://github.com/digdir/designsystemet/issues/2492). |
 | [Checkbox](https://designsystemet.no/no/components/docs/checkbox/overview) | 18.09.26 |
-| [Chip](https://designsystemet.no/no/components/docs/chip/overview) | |
+| [Chip](https://designsystemet.no/no/components/docs/chip/overview) | Holding of this, because of https://github.com/digdir/designsystemet/issues/5305 |
 | [Details](https://designsystemet.no/no/components/docs/details/overview) | |
 | [Dialog](https://designsystemet.no/no/components/docs/dialog/overview) | |
 | [Divider](https://designsystemet.no/no/components/docs/divider/overview) | |
