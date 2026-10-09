@@ -10,7 +10,7 @@
 | [Checkbox](https://designsystemet.no/no/components/docs/checkbox/overview) | 18.09.26 |
 | [Chip](https://designsystemet.no/no/components/docs/chip/overview) | Holding of this, because of https://github.com/digdir/designsystemet/issues/5305 |
 | [Details](https://designsystemet.no/no/components/docs/details/overview) | 25.09.26 |
-| [Dialog](https://designsystemet.no/no/components/docs/dialog/overview) | |
+| [Dialog](https://designsystemet.no/no/components/docs/dialog/overview) | 01.10.26 |
 | [Divider](https://designsystemet.no/no/components/docs/divider/overview) | |
 | [Dropdown](https://designsystemet.no/no/components/docs/dropdown/overview) | |
 | [Error summary](https://designsystemet.no/no/components/docs/error-summary/overview) | |
