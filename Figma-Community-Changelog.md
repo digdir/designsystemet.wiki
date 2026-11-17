@@ -9,7 +9,7 @@ Previous releases will remain available on this page for reference.
 ***
 
 **V1 releases:**
-- [Version 1.24.0 and newer](https://designsystemet.no/no/fundamentals/figma/changelog#1240)
+- [Figma community v.1.24.0 and newer](https://designsystemet.no/no/fundamentals/figma/changelog)
 - [Figma community v.1.23.0](https://github.com/digdir/designsystemet/issues/5150) (October 2026)
 - [Figma community v.1.19.0](https://github.com/digdir/designsystemet/issues/5037) (August 2026)
 - [Figma community v.1.17.0](https://github.com/digdir/designsystemet/issues/4770) (June 2026)
