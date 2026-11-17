@@ -1,6 +1,6 @@
 # Released versions to Figma Community
 
-## Changelog moved
+## ⚠️ Changelog moved
 
 Starting with version 1.24.0, the Figma Community changelog will no longer be published here. You can find all new releases and updates on [designsystemet.no](https://designsystemet.no/no/fundamentals/figma/changelog).
 
