@@ -1,10 +1,13 @@
-**Released versions to Figma Community**
+# Released versions to Figma Community
 
-Note: The version number of the Figma file may occasionally jump ahead. This is to ensure it reflects the current version of Designsystemet (code), maintaining alignment between design and implementation. The goal is to make it easier to navigate between versions, whether you're working in Figma or with code.
+## Changelog moved
 
+Starting with version 1.24.0, the Figma Community changelog will no longer be published here. You can find all new releases and updates on [designsystemet.no](https://designsystemet.no/no/fundamentals/figma/changelog).
 
+Previous releases will remain available on this page for reference.
 
----
+***
+
 **V1 releases:**
 - [Figma community v.1.23.0](https://github.com/digdir/designsystemet/issues/5150) (October 2026)
 - [Figma community v.1.19.0](https://github.com/digdir/designsystemet/issues/5037) (August 2026)
@@ -33,3 +36,5 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
 - [Figma Community 1.0.2-beta](https://github.com/digdir/designsystem/issues/1300) (January 2024)
 
 ----
+
+Note: The version number of the Figma file may occasionally jump ahead. This is to ensure it reflects the current version of Designsystemet (code), maintaining alignment between design and implementation. The goal is to make it easier to navigate between versions, whether you're working in Figma or with code.
